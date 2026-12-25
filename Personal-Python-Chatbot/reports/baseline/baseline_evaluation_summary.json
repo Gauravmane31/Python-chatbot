@@ -1,0 +1,15 @@
+{
+  "threshold": 0.34,
+  "dataset_size": 135,
+  "retrieval_sample_count": 100,
+  "out_of_domain_sample_count": 35,
+  "top1_accuracy": 1.0,
+  "top3_accuracy": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "precision_at_3": 0.33333333333333326,
+  "fallback_precision": 1.0,
+  "fallback_recall": 1.0,
+  "false_acceptance_rate": 0.0,
+  "correct_top1": 100,
+  "correct_top3": 100
+}

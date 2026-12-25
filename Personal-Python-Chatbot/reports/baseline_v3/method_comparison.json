@@ -1,0 +1,516 @@
+{
+  "chosen_mode": "hybrid_tfidf_bm25",
+  "best_by_top1_plus_fallback": "tfidf_bm25",
+  "validation_calibration_sweep": [
+    {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "fallback_recall": 0.7333,
+      "false_acceptance_rate": 0.2667,
+      "accepted_precision": 0.7797,
+      "objective": 0.6862
+    },
+    {
+      "threshold": 0.11,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.12,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.13,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.14,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.16,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.17,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.18,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.19,
+      "coverage": 1.0,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.7931,
+      "objective": 0.7689
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 0.9818,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.807,
+      "objective": 0.7616
+    },
+    {
+      "threshold": 0.21,
+      "coverage": 0.9818,
+      "fallback_recall": 0.8,
+      "false_acceptance_rate": 0.2,
+      "accepted_precision": 0.807,
+      "objective": 0.7616
+    },
+    {
+      "threshold": 0.22,
+      "coverage": 0.9818,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8214,
+      "objective": 0.8407
+    },
+    {
+      "threshold": 0.23,
+      "coverage": 0.9636,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8364,
+      "objective": 0.8326
+    },
+    {
+      "threshold": 0.24,
+      "coverage": 0.9636,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8364,
+      "objective": 0.8326
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.9636,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8364,
+      "objective": 0.8326
+    },
+    {
+      "threshold": 0.26,
+      "coverage": 0.9455,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8333,
+      "objective": 0.8243
+    },
+    {
+      "threshold": 0.27,
+      "coverage": 0.9091,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8462,
+      "objective": 0.8074
+    },
+    {
+      "threshold": 0.28,
+      "coverage": 0.8909,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8627,
+      "objective": 0.7986
+    },
+    {
+      "threshold": 0.29,
+      "coverage": 0.8909,
+      "fallback_recall": 0.8667,
+      "false_acceptance_rate": 0.1333,
+      "accepted_precision": 0.8627,
+      "objective": 0.7986
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.8727,
+      "fallback_recall": 0.9333,
+      "false_acceptance_rate": 0.0667,
+      "accepted_precision": 0.898,
+      "objective": 0.862
+    },
+    {
+      "threshold": 0.31,
+      "coverage": 0.8545,
+      "fallback_recall": 0.9333,
+      "false_acceptance_rate": 0.0667,
+      "accepted_precision": 0.8958,
+      "objective": 0.8522
+    },
+    {
+      "threshold": 0.32,
+      "coverage": 0.8364,
+      "fallback_recall": 0.9333,
+      "false_acceptance_rate": 0.0667,
+      "accepted_precision": 0.9149,
+      "objective": 0.8422
+    },
+    {
+      "threshold": 0.33,
+      "coverage": 0.8182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 0.9556,
+      "objective": 0.9
+    },
+    {
+      "threshold": 0.34,
+      "coverage": 0.8,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 0.9545,
+      "objective": 0.8889
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.8,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 0.9545,
+      "objective": 0.8889
+    },
+    {
+      "threshold": 0.36,
+      "coverage": 0.7455,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 0.9512,
+      "objective": 0.8542
+    },
+    {
+      "threshold": 0.37,
+      "coverage": 0.7273,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 0.95,
+      "objective": 0.8421
+    },
+    {
+      "threshold": 0.38,
+      "coverage": 0.6545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7912
+    },
+    {
+      "threshold": 0.39,
+      "coverage": 0.6545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7912
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.6545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7912
+    },
+    {
+      "threshold": 0.41,
+      "coverage": 0.6545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7912
+    },
+    {
+      "threshold": 0.42,
+      "coverage": 0.6364,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7778
+    },
+    {
+      "threshold": 0.43,
+      "coverage": 0.6182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.764
+    },
+    {
+      "threshold": 0.44,
+      "coverage": 0.6182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.764
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.6182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.764
+    },
+    {
+      "threshold": 0.46,
+      "coverage": 0.6182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.764
+    },
+    {
+      "threshold": 0.47,
+      "coverage": 0.6,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.75
+    },
+    {
+      "threshold": 0.48,
+      "coverage": 0.5818,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7356
+    },
+    {
+      "threshold": 0.49,
+      "coverage": 0.5636,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.7209
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.5273,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.6905
+    },
+    {
+      "threshold": 0.51,
+      "coverage": 0.5091,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.6747
+    },
+    {
+      "threshold": 0.52,
+      "coverage": 0.4909,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.6585
+    },
+    {
+      "threshold": 0.53,
+      "coverage": 0.4545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.625
+    },
+    {
+      "threshold": 0.54,
+      "coverage": 0.4182,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.5897
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.3818,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.5526
+    },
+    {
+      "threshold": 0.56,
+      "coverage": 0.3818,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.5526
+    },
+    {
+      "threshold": 0.57,
+      "coverage": 0.3273,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.4932
+    },
+    {
+      "threshold": 0.58,
+      "coverage": 0.3273,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.4932
+    },
+    {
+      "threshold": 0.59,
+      "coverage": 0.2909,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.4507
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.2545,
+      "fallback_recall": 1.0,
+      "false_acceptance_rate": 0.0,
+      "accepted_precision": 1.0,
+      "objective": 0.4058
+    }
+  ],
+  "modes": {
+    "tfidf_only": {
+      "calibration": {
+        "threshold": 0.22,
+        "coverage": 0.8727,
+        "fallback_recall": 1.0,
+        "false_acceptance_rate": 0.0,
+        "accepted_precision": 0.9375,
+        "objective": 0.932
+      },
+      "test": {
+        "threshold": 0.22,
+        "top1_accuracy": 0.7397,
+        "top3_accuracy": 0.8356,
+        "top5_accuracy": 0.8904,
+        "mean_reciprocal_rank": 0.7947,
+        "ndcg_at_3": 0.7966,
+        "fallback_recall": 0.95,
+        "fallback_precision": 0.5278,
+        "false_acceptance_rate": 0.05,
+        "false_rejection_rate": 0.2329,
+        "coverage": 0.7671,
+        "accepted_precision": 0.8421,
+        "median_latency_ms": 2.336
+      }
+    },
+    "bm25_only": {
+      "calibration": {
+        "threshold": 0.59,
+        "coverage": 0.8545,
+        "fallback_recall": 0.9333,
+        "false_acceptance_rate": 0.0667,
+        "accepted_precision": 0.8542,
+        "objective": 0.8522
+      },
+      "test": {
+        "threshold": 0.59,
+        "top1_accuracy": 0.7808,
+        "top3_accuracy": 0.863,
+        "top5_accuracy": 0.8904,
+        "mean_reciprocal_rank": 0.8258,
+        "ndcg_at_3": 0.8309,
+        "fallback_recall": 1.0,
+        "fallback_precision": 0.7407,
+        "false_acceptance_rate": 0.0,
+        "false_rejection_rate": 0.0959,
+        "coverage": 0.9041,
+        "accepted_precision": 0.8182,
+        "median_latency_ms": 2.301
+      }
+    },
+    "tfidf_bm25": {
+      "calibration": {
+        "threshold": 0.37,
+        "coverage": 0.8182,
+        "fallback_recall": 1.0,
+        "false_acceptance_rate": 0.0,
+        "accepted_precision": 0.9333,
+        "objective": 0.9
+      },
+      "test": {
+        "threshold": 0.37,
+        "top1_accuracy": 0.7808,
+        "top3_accuracy": 0.8904,
+        "top5_accuracy": 0.8904,
+        "mean_reciprocal_rank": 0.8311,
+        "ndcg_at_3": 0.8464,
+        "fallback_recall": 1.0,
+        "fallback_precision": 0.5714,
+        "false_acceptance_rate": 0.0,
+        "false_rejection_rate": 0.2055,
+        "coverage": 0.7945,
+        "accepted_precision": 0.8793,
+        "median_latency_ms": 2.358
+      }
+    },
+    "hybrid_tfidf_bm25": {
+      "calibration": {
+        "threshold": 0.33,
+        "coverage": 0.8182,
+        "fallback_recall": 1.0,
+        "false_acceptance_rate": 0.0,
+        "accepted_precision": 0.9556,
+        "objective": 0.9
+      },
+      "test": {
+        "threshold": 0.33,
+        "top1_accuracy": 0.7808,
+        "top3_accuracy": 0.8904,
+        "top5_accuracy": 0.8904,
+        "mean_reciprocal_rank": 0.8311,
+        "ndcg_at_3": 0.8464,
+        "fallback_recall": 1.0,
+        "fallback_precision": 0.5128,
+        "false_acceptance_rate": 0.0,
+        "false_rejection_rate": 0.2603,
+        "coverage": 0.7397,
+        "accepted_precision": 0.8889,
+        "median_latency_ms": 5.103
+      }
+    }
+  }
+}

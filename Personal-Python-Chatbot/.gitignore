@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+data/feedback.json
+frontend/vite.config.js
+frontend/dist/
+frontend/node_modules/

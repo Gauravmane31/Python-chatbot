@@ -1,0 +1,202 @@
+{
+  "threshold": 0.33,
+  "dataset_size": 103,
+  "retrieval_sample_count": 83,
+  "out_of_domain_sample_count": 20,
+  "top1_accuracy": 0.7831,
+  "top3_accuracy": 0.8916,
+  "top5_accuracy": 0.8916,
+  "mean_reciprocal_rank": 0.8313,
+  "precision_at_1": 0.7831,
+  "precision_at_3": 0.2972,
+  "recall_at_3": 0.8916,
+  "ndcg_at_3": 0.8468,
+  "ndcg_at_5": 0.8468,
+  "fallback_precision": 0.5,
+  "fallback_recall": 1.0,
+  "false_acceptance_rate": 0.0,
+  "false_rejection_rate": 0.241,
+  "coverage": 0.759,
+  "accepted_precision": 0.873,
+  "correct_top1": 65,
+  "correct_top3": 74,
+  "correct_top5": 74,
+  "false_acceptances": 0,
+  "false_rejections": 20,
+  "median_latency_ms": 2.381,
+  "p95_latency_ms": 2.66,
+  "by_query_style": {
+    "code": {
+      "count": 4,
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.5
+    },
+    "comparison": {
+      "count": 8,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    },
+    "complexity": {
+      "count": 2,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    },
+    "error": {
+      "count": 4,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.75
+    },
+    "hinglish": {
+      "count": 4,
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 0.75,
+      "accepted_rate": 1.0
+    },
+    "paraphrase": {
+      "count": 36,
+      "top1_accuracy": 0.6111,
+      "top3_accuracy": 0.8056,
+      "accepted_rate": 0.5556
+    },
+    "punctuation": {
+      "count": 3,
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "accepted_rate": 1.0
+    },
+    "short": {
+      "count": 13,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.9231
+    },
+    "typo": {
+      "count": 9,
+      "top1_accuracy": 0.8889,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    }
+  },
+  "by_difficulty": {
+    "Advanced": {
+      "count": 14,
+      "top1_accuracy": 0.5714,
+      "top3_accuracy": 0.8571,
+      "accepted_rate": 0.5
+    },
+    "Beginner": {
+      "count": 28,
+      "top1_accuracy": 0.8929,
+      "top3_accuracy": 0.9286,
+      "accepted_rate": 0.9286
+    },
+    "Intermediate": {
+      "count": 41,
+      "top1_accuracy": 0.7805,
+      "top3_accuracy": 0.878,
+      "accepted_rate": 0.7317
+    }
+  },
+  "by_category": {
+    "Advanced Python": {
+      "count": 2,
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.5
+    },
+    "Algorithms & Interview Prep": {
+      "count": 12,
+      "top1_accuracy": 0.8333,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.75
+    },
+    "Backend & Web Development": {
+      "count": 2,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    },
+    "Concurrency & Async": {
+      "count": 3,
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "accepted_rate": 0.6667
+    },
+    "Control Flow": {
+      "count": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.6667
+    },
+    "Data Science & ML": {
+      "count": 7,
+      "top1_accuracy": 0.8571,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.7143
+    },
+    "Data Structures": {
+      "count": 9,
+      "top1_accuracy": 0.8889,
+      "top3_accuracy": 0.8889,
+      "accepted_rate": 0.8889
+    },
+    "Exceptions & Debugging": {
+      "count": 9,
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.7778,
+      "accepted_rate": 0.6667
+    },
+    "File Handling": {
+      "count": 4,
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 0.75,
+      "accepted_rate": 1.0
+    },
+    "Functions": {
+      "count": 4,
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.75,
+      "accepted_rate": 0.5
+    },
+    "Iterators & Generators": {
+      "count": 4,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.75
+    },
+    "Modules & Packages": {
+      "count": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    },
+    "Object-Oriented Programming": {
+      "count": 8,
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 0.875
+    },
+    "Python Fundamentals": {
+      "count": 4,
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 1.0,
+      "accepted_rate": 1.0
+    },
+    "Standard Library": {
+      "count": 6,
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "accepted_rate": 0.6667
+    },
+    "Testing & Software Engineering": {
+      "count": 3,
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "accepted_rate": 0.3333
+    }
+  }
+}

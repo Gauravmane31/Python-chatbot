@@ -1,0 +1,104 @@
+question,expected_id,acceptable_ids,predicted_id,top_ids,top_score,accepted,rejection_reason,type,query_style,split,category,difficulty,hit1,hit3,hit5,rank
+what is pytohn,py001,py001,py001,py001|py542|py037|py023|py015,0.5593,True,,retrieval,typo,test,Python Fundamentals,Beginner,True,True,True,1
+explain inheretance,py040,py040,py040,py040|py111|py521|py518|py044,0.7172,True,,retrieval,typo,test,Object-Oriented Programming,Intermediate,True,True,True,1
+polymorfism example in python,py041,py041,py041,py041|py522|py539|py004|py018,0.4906,True,,retrieval,typo,test,Object-Oriented Programming,Intermediate,True,True,True,1
+what is list comprehensons,py104,py104,py104,py104|py015|py509|py102|py508,0.3613,True,,retrieval,typo,test,Control Flow,Intermediate,True,True,True,1
+virtual envirnoment python,py066,py066|py487,py487,py487|py066|py560|py446|py545,0.5416,True,,retrieval,typo,test,Modules & Packages,Beginner,True,True,True,1
+genrator expression memory python,py537,py537|py062,py537,py537|py062|py470|py069|py514,0.4743,True,,retrieval,typo,test,Iterators & Generators,Intermediate,True,True,True,1
+fucntion in pythn',py025,py025,py031,py031|py025|py034|py462|py029,0.368,True,,retrieval,typo,test,Functions,Beginner,False,True,True,2
+what is dictionry,py021,py021,py021,py021|py022|py105|py508|py453,0.6122,True,,retrieval,typo,test,Data Structures,Beginner,True,True,True,1
+explain tupl,py018,py018,py018,py018|py508|py003|py029|py541,0.663,True,,retrieval,typo,test,Data Structures,Beginner,True,True,True,1
+explain list',py015,py015,py015,py015|py452|py104|py102|py103,0.5976,True,,retrieval,punctuation,test,Data Structures,Beginner,True,True,True,1
+what is dictionary!!,py021,py021,py021,py021|py022|py105|py508|py453,0.6122,True,,retrieval,punctuation,test,Data Structures,Beginner,True,True,True,1
+python exception handling?,py049,py049,py054,py054|py113|py051|py052|py478,0.3612,True,,retrieval,punctuation,test,Exceptions & Debugging,Beginner,False,False,False,
+set,py019,py019,py019,py019|py020|py508|py455|py511,0.6519,True,,retrieval,short,test,Data Structures,Beginner,True,True,True,1
+string,py013,py013,py013,py013|py014|py100|py101|py454,0.6452,True,,retrieval,short,test,Data Structures,Beginner,True,True,True,1
+oop,py037,py037,py037,py037|py040|py463|py038|py110,0.562,True,,retrieval,short,test,Object-Oriented Programming,Beginner,True,True,True,1
+iterator,py061,py061,py061,py061|py469|py116|py062|py091,0.6964,True,,retrieval,short,test,Iterators & Generators,Intermediate,True,True,True,1
+exception,py049,py049,py049,py049|py113|py051|py052|py054,0.5977,True,,retrieval,short,test,Exceptions & Debugging,Beginner,True,True,True,1
+duck typing,py539,py539,py539,py539|py468|py473|py072|py001,0.5486,True,,retrieval,short,test,Advanced Python,Intermediate,True,True,True,1
+itertools,py542,py542,py542,py542|py108|py543|py061|py116,0.5272,True,,retrieval,short,test,Standard Library,Intermediate,True,True,True,1
+pathlib,py115,py115,py115,py115|py114|py117|py545|py077,0.6212,True,,retrieval,short,test,File Handling,Beginner,True,True,True,1
+logging levels,py497,py497,py497,py497|py560|py533|py479|py567,0.7376,True,,retrieval,short,test,Standard Library,Intermediate,True,True,True,1
+sliding window,py564,py564,py564,py564|py044|py023|py452|py554,0.5518,True,,retrieval,short,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+timsort,py565,py565,py565,py565|py102|py088|py089|py087,0.2724,False,below_threshold,retrieval,short,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+tf-idf,py081,py081,py081,py081|py554|py536|py555|py001,0.566,True,,retrieval,short,test,Data Science & ML,Intermediate,True,True,True,1
+cosine similarity,py082,py082,py082,py082|py482|py005|py501|py083,0.7774,True,,retrieval,short,test,Data Science & ML,Intermediate,True,True,True,1
+How does Python convert source text into bytecode before running it?,py446,py446,py446,py446|py004|py055|py056|py100,0.385,True,,retrieval,paraphrase,test,Python Fundamentals,Beginner,True,True,True,1
+Which objects count as false in an if condition?,py451,py451,py007,py007|py451|py493|py475|py094,0.3737,True,,retrieval,paraphrase,test,Python Fundamentals,Intermediate,False,True,True,2
+What order does Python search variable names inside nested functions?,py460,py460,py033,py033|py085|py086|py002|py456,0.328,False,below_threshold,retrieval,paraphrase,test,Functions,Intermediate,False,False,False,
+How does an inner function remember values after its outer function returns?,py109,py109|py459,py459,py459|py462|py036|py025|py109,0.3142,False,below_threshold,retrieval,paraphrase,test,Functions,Advanced,True,True,True,1
+What is the difference between creating an instance and initializing it?,py463,py463,py048,py048|py047|py463|py038|py074,0.4324,True,,retrieval,paraphrase,test,Object-Oriented Programming,Advanced,False,True,True,3
+How do you iterate with both index and item cleanly?,py512,py512,py512,py512|py105|py527|py017|py016,0.3141,False,below_threshold,retrieval,paraphrase,test,Control Flow,Beginner,True,True,True,1
+When does an else block attached to a for loop execute?,py513,py513,py513,py513|py053|py007|py008|py492,0.3813,True,,retrieval,paraphrase,test,Control Flow,Intermediate,True,True,True,1
+Why should you never load untrusted pickle files?,py482,py482,py482,py482|py058|py481|py059|py505,0.4221,True,,retrieval,paraphrase,test,File Handling,Advanced,True,True,True,1
+How to read huge multi-gigabyte text files without running out of RAM,py505,py505,py055,py055|py481|py059|py484|py056,0.3349,True,,retrieval,paraphrase,test,File Handling,Intermediate,False,False,False,
+How do you make a custom class work with the + operator?,py520,py520,py052,py052|py096|py520|py551|py516,0.3577,True,,retrieval,paraphrase,test,Object-Oriented Programming,Intermediate,False,True,True,3
+Enforce that subclasses implement a required method,py519,py519,py519,py519|py045|py044|py046|py047,0.2841,False,below_threshold,retrieval,paraphrase,test,Object-Oriented Programming,Intermediate,True,True,True,1
+Pass extra configuration arguments into a decorator,py516,py516,py516,py516|py063|py029|py030|py011,0.3471,True,,retrieval,paraphrase,test,Functions,Advanced,True,True,True,1
+Save memory by evaluating sequences lazily one item at a time,py537,py062|py537,py537,py537|py069|py061|py016|py544,0.3146,False,below_threshold,retrieval,paraphrase,test,Iterators & Generators,Intermediate,True,True,True,1
+What happens when two threads increment a shared counter without a lock?,py493,py493,py489,py489|py503|py507|py564|py541,0.3061,False,below_threshold,retrieval,paraphrase,test,Concurrency & Async,Advanced,False,False,False,
+How does NumPy add a 1D vector to every row of a 2D matrix?,py552,py552,py073,py073|py494|py552|py074|py016,0.3027,False,below_threshold,retrieval,paraphrase,test,Data Science & ML,Intermediate,False,True,True,3
+Stop data leakage when scaling features before model training,py554,py554,py554,py554|py078|py023|py446|py080,0.3545,True,,retrieval,paraphrase,test,Data Science & ML,Intermediate,True,True,True,1
+Group rows and sum values in a table using Pandas,py119,py119,py119,py119|py075|py118|py553|py507,0.5052,True,,retrieval,paraphrase,test,Data Science & ML,Intermediate,True,True,True,1
+Combine two DataFrames on a shared ID column and fill NaNs,py553,py553,py553,py553|py507|py564|py503|py458,0.2854,False,below_threshold,retrieval,paraphrase,test,Data Science & ML,Intermediate,True,True,True,1
+Automatically validate JSON request bodies in a Python API,py558,py558,py558,py558|py483|py060|py079|py501,0.3621,True,,retrieval,paraphrase,test,Backend & Web Development,Intermediate,True,True,True,1
+Memoize recursive calls to speed up Fibonacci,py543,py543,py032,py032|py549|py461|py472|py526,0.2907,False,below_threshold,retrieval,paraphrase,test,Standard Library,Intermediate,False,False,False,
+Double-ended queue with O(1) pop from left side,py541,py541,py566,py566|py017|py509|py517|py512,0.2492,False,below_threshold,retrieval,paraphrase,test,Standard Library,Intermediate,False,False,False,
+Find all pairs of indices in an array that sum to a target,py507,py507,py120,py120|py507|py504|py092|py074,0.35,True,,retrieval,paraphrase,test,Algorithms & Interview Prep,Intermediate,False,True,True,2
+Check whether two words contain the exact same letters,py503,py503,py503,py503|py114|py100|py507|py564,0.4723,True,,retrieval,paraphrase,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+Measure which Python function is taking the most CPU time,py500,py500,py544,py544|py083|py563|py541|py540,0.2331,False,below_threshold,retrieval,paraphrase,test,Testing & Software Engineering,Intermediate,False,False,False,
+Re-raise a converted exception without losing the root cause,py113,py113|py478,py051,py051|py113|py052|py478|py054,0.305,False,below_threshold,retrieval,paraphrase,test,Exceptions & Debugging,Advanced,False,True,True,2
+How to inspect and pause code execution line by line,py533,py533,py533,py533|py446|py550|py548|py505,0.3266,False,below_threshold,retrieval,paraphrase,test,Exceptions & Debugging,Intermediate,True,True,True,1
+"What are HTTP 201, 404, and 422 status codes?",py557,py557,py557,py557|py070|py003|py107|py536,0.5527,True,,retrieval,paraphrase,test,Backend & Web Development,Beginner,True,True,True,1
+Generate temporary directories that clean up automatically,py549,py549,py549,py549|py558|py502|py562|py526,0.4035,True,,retrieval,paraphrase,test,Standard Library,Intermediate,True,True,True,1
+How do you preserve original insertion order while removing duplicates?,py093,py093,py093,py093|py089|py457|py455|py464,0.3593,True,,retrieval,paraphrase,test,Algorithms & Interview Prep,Beginner,True,True,True,1
+How does CPython handle objects that reference each other in a cycle?,py476,py476,py475,py475|py476|py069|py110|py509,0.3158,False,below_threshold,retrieval,paraphrase,test,Advanced Python,Advanced,False,True,True,2
+Why does a list grow faster than one slot at a time when appending?,py509,py509,py016,py016|py537|py061|py083|py570,0.2719,False,below_threshold,retrieval,paraphrase,test,Data Structures,Advanced,False,False,False,
+Handle file pointers with seek and tell,py536,py536,py536,py536|py564|py057|py055|py056,0.4429,True,,retrieval,paraphrase,test,File Handling,Beginner,True,True,True,1
+How do pyproject.toml files describe Python packages?,py488,py488,py488,py488|py065|py481|py505|py059,0.4735,True,,retrieval,paraphrase,test,Modules & Packages,Intermediate,True,True,True,1
+Run the same pytest function against ten input cases,py561,py561,py561,py561|py498|py006|py517|py501,0.2976,False,below_threshold,retrieval,paraphrase,test,Testing & Software Engineering,Intermediate,True,True,True,1
+Check if a word reads the same backward and forward,py090,py090,py090,py090|py503|py114|py094|py007,0.3798,True,,retrieval,paraphrase,test,Algorithms & Interview Prep,Beginner,True,True,True,1
+Explain PEP 8 naming and code quality linters like ruff and mypy,py562,py562,py562,py562|py002|py502|py446|py533,0.4081,True,,retrieval,paraphrase,test,Testing & Software Engineering,Intermediate,True,True,True,1
+python me list aur tuple me kya farak hai,py508,py508|py018|py015,py508,py508|py018|py015|py003|py103,0.5464,True,,retrieval,hinglish,test,Data Structures,Beginner,True,True,True,1
+threading aur multiprocessing me kya antar hai,py540,py540,py540,py540|py490|py489|py508|py095,0.4935,True,,retrieval,hinglish,test,Concurrency & Async,Advanced,True,True,True,1
+generator kya hota hai python me,py062,py062|py470,py062,py062|py470|py537|py061|py471,0.4855,True,,retrieval,hinglish,test,Iterators & Generators,Intermediate,True,True,True,1
+exception handling kaise kare python me,py049,py049,py054,py054|py113|py051|py052|py478,0.3352,True,,retrieval,hinglish,test,Exceptions & Debugging,Beginner,False,False,False,
+list vs tuple vs set vs dict,py508,py508,py508,py508|py003|py540|py559|py447,0.6631,True,,retrieval,comparison,test,Data Structures,Beginner,True,True,True,1
+threading vs multiprocessing vs asyncio,py540,py540,py540,py540|py490|py559|py508|py447,0.7367,True,,retrieval,comparison,test,Concurrency & Async,Advanced,True,True,True,1
+pytorch vs tensorflow,py555,py555,py555,py555|py540|py508|py559|py447,0.6829,True,,retrieval,comparison,test,Data Science & ML,Intermediate,True,True,True,1
+composition vs aggregation vs inheritance,py521,py521|py111,py521,py521|py111|py110|py466|py508,0.7645,True,,retrieval,comparison,test,Object-Oriented Programming,Intermediate,True,True,True,1
+dynamic programming vs backtracking,py568,py568,py568,py568|py521|py555|py540|py559,0.6563,True,,retrieval,comparison,test,Algorithms & Interview Prep,Advanced,True,True,True,1
+os vs sys module,py545,py545,py545,py545|py064|py540|py508|py559,0.5041,True,,retrieval,comparison,test,Standard Library,Beginner,True,True,True,1
+merge sort vs quick sort,py565,py565,py565,py565|py102|py087|py088|py089,0.5634,True,,retrieval,comparison,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+comments vs docstrings,py449,py449,py449,py449|py502|py508|py559|py540,0.5462,True,,retrieval,comparison,test,Python Fundamentals,Intermediate,True,True,True,1
+grid = [[0]*2]*3; grid[0][0] = 9,py569,py569,py569,py569|py451|py570|py044|py119,0.3268,False,below_threshold,retrieval,code,test,Algorithms & Interview Prep,Advanced,True,True,True,1
+if __name__ == '__main__':,py534,py534,py534,py534|py447|py098|py520|py012,0.6565,True,,retrieval,code,test,Modules & Packages,Beginner,True,True,True,1
+what is the output of [lambda: i for i in range(3)],py569,py569,py450,py450|py569|py006|py031|py517,0.2789,False,below_threshold,retrieval,code,test,Algorithms & Interview Prep,Advanced,False,True,True,2
+super() diamond inheritance multiple bases,py518,py518|py464,py518,py518|py040|py111|py521|py490,0.5505,True,,retrieval,code,test,Object-Oriented Programming,Advanced,True,True,True,1
+NameError: name 'foo' is not defined,py528,py528,py528,py528|py523|py025|py045|py031,0.527,True,,retrieval,error,test,Exceptions & Debugging,Beginner,True,True,True,1
+ModuleNotFoundError: No module named 'requests',py531,py531,py531,py531|py064|py485|py525|py551,0.452,True,,retrieval,error,test,Exceptions & Debugging,Beginner,True,True,True,1
+IndentationError: unexpected indent,py529,py529,py529,py529|py525|py532|py527|py025,0.2568,False,below_threshold,retrieval,error,test,Exceptions & Debugging,Beginner,True,True,True,1
+RecursionError: maximum recursion depth exceeded,py532,py532,py532,py532|py032|py461|py092|py567,0.5019,True,,retrieval,error,test,Exceptions & Debugging,Beginner,True,True,True,1
+Big-O time complexity of Python list dict set operations,py570,py570|py083,py570,py570|py083|py508|py084|py003,0.5047,True,,retrieval,complexity,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+time complexity of binary search,py086,py086|py083,py086,py086|py083|py570|py084|py085,0.4896,True,,retrieval,complexity,test,Algorithms & Interview Prep,Intermediate,True,True,True,1
+Who painted the Mona Lisa?,,,py092,py092|py026|py095|py111|py048,0.0534,False,out_of_domain,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+How do I change a flat car tire?,,,py102,py102|py014|py091|py103|py101,0.2932,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+Give me a biryani recipe with basmati rice,,,py053,py053|py009|py092|py010|py076,0.0671,False,out_of_domain,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+What is the distance from Earth to Mars?,,,py048,py048|py111|py471|py026|py113,0.1096,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+How do stock options work in finance?,,,py021,py021|py052|py519|py051|py520,0.0844,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+Best tourist places to visit in Switzerland,,,py563,py563|py088|py054|py102|py057,0.2043,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+What year did World War II end?,,,py057,py057|py016|py496|py085|py014,0.1953,False,out_of_domain,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+Explain Einstein's theory of general relativity,,,py514,py514|py101|py476|py550|py542,0.1558,False,out_of_domain,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+How to renew a passport in India?,,,py029,py029|py030|py011|py102|py057,0.0636,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+Latest NBA basketball playoff scores,,,py499,py499|py498|py033|py080|py569,0.0366,False,out_of_domain,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+How do I train my golden retriever puppy?,,,py080,py080|py103|py091|py099|py101,0.1969,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+What is the boiling point of mercury?,,,py534,py534|py026|py095|py111|py048,0.237,False,below_threshold,out_of_domain,out_of_domain,test,out_of_domain,out_of_domain,,,,
+Build an Android UI with Kotlin and Compose,,,py548,py548|py558|py488|py106|py466,0.2114,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+How to deploy microservices with Terraform and Kubernetes,,,py029,py029|py030|py059|py077|py076,0.0544,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+Write a Solidity smart contract for NFT minting,,,py056,py056|py060|py516|py092|py481,0.3679,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+Unity C# rigidbody collision detection,,,py499,py499|py533|py476|py019|py025,0.0322,False,below_threshold,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+How to style a responsive navbar with CSS flexbox,,,py517,py517|py029|py059|py030|py076,0.1659,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+Laravel PHP Eloquent relationships tutorial,,,py110,py110|py486|py521|py457|py097,0.2345,False,below_threshold,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+Node.js Express middleware for session cookies,,,py560,py560|py537|py496|py514|py050,0.363,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,
+Angular RxJS observables vs Svelte stores,,,py508,py508|py540|py447|py559|py521,0.2474,False,unsupported_technology,out_of_domain,unsupported_tech,test,out_of_domain,out_of_domain,,,,

@@ -1,0 +1,2402 @@
+[
+  {
+    "question": "I need to understand What is Python.",
+    "expected_id": "py001",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I create a variable in Python.",
+    "expected_id": "py002",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What are Python data types?",
+    "expected_id": "py003",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I convert a string to an integer.",
+    "expected_id": "py004",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What arithmetic operators are available in Python.",
+    "expected_id": "py005",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How does Python accept user input?",
+    "expected_id": "py006",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do if, elif, and else work.",
+    "expected_id": "py007",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is the difference between for and while loops.",
+    "expected_id": "py008",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What does break do in a loop?",
+    "expected_id": "py009",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What does continue do in a loop.",
+    "expected_id": "py010",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is pass in Python.",
+    "expected_id": "py011",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What comparison and logical operators does Python use?",
+    "expected_id": "py012",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I manipulate a Python string.",
+    "expected_id": "py013",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is string immutability.",
+    "expected_id": "py014",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a Python list?",
+    "expected_id": "py015",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I add items to a list.",
+    "expected_id": "py016",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I remove items from a list.",
+    "expected_id": "py017",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a tuple in Python?",
+    "expected_id": "py018",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a set.",
+    "expected_id": "py019",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I perform set union and intersection.",
+    "expected_id": "py020",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a Python dictionary?",
+    "expected_id": "py021",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I access dictionary values safely.",
+    "expected_id": "py022",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is slicing in Python.",
+    "expected_id": "py023",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is mutable and immutable data?",
+    "expected_id": "py024",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I define a function.",
+    "expected_id": "py025",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is the difference between parameters and arguments.",
+    "expected_id": "py026",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do default arguments work?",
+    "expected_id": "py027",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do keyword arguments work.",
+    "expected_id": "py028",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is *args.",
+    "expected_id": "py029",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is **kwargs?",
+    "expected_id": "py030",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a lambda function.",
+    "expected_id": "py031",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How does recursion work.",
+    "expected_id": "py032",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is variable scope in Python?",
+    "expected_id": "py033",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What does return do.",
+    "expected_id": "py034",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What does map do.",
+    "expected_id": "py035",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What does filter do?",
+    "expected_id": "py036",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a class in Python.",
+    "expected_id": "py037",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is an object.",
+    "expected_id": "py038",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is __init__?",
+    "expected_id": "py039",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is inheritance.",
+    "expected_id": "py040",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is polymorphism.",
+    "expected_id": "py041",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is encapsulation?",
+    "expected_id": "py042",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is abstraction.",
+    "expected_id": "py043",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is method overriding.",
+    "expected_id": "py044",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a class method?",
+    "expected_id": "py045",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a static method.",
+    "expected_id": "py046",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is an instance method.",
+    "expected_id": "py047",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is the difference between class and instance attributes?",
+    "expected_id": "py048",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How does try and except work.",
+    "expected_id": "py049",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is finally used for.",
+    "expected_id": "py050",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do I raise an exception?",
+    "expected_id": "py051",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I create a custom exception.",
+    "expected_id": "py052",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is else in a try statement.",
+    "expected_id": "py053",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use Should I catch Exception broadly?",
+    "expected_id": "py054",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I read a text file.",
+    "expected_id": "py055",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I write a text file.",
+    "expected_id": "py056",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do I append to a file?",
+    "expected_id": "py057",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand Why should I use a context manager for files.",
+    "expected_id": "py058",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I work with CSV files.",
+    "expected_id": "py059",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do I read and write JSON?",
+    "expected_id": "py060",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is an iterator.",
+    "expected_id": "py061",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is a generator.",
+    "expected_id": "py062",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a decorator?",
+    "expected_id": "py063",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a module.",
+    "expected_id": "py064",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is a Python package.",
+    "expected_id": "py065",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use Why should I use a virtual environment?",
+    "expected_id": "py066",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is shallow copy.",
+    "expected_id": "py067",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is deep copy.",
+    "expected_id": "py068",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How does Python memory management work?",
+    "expected_id": "py069",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What are Python dunder methods.",
+    "expected_id": "py070",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is a context manager protocol.",
+    "expected_id": "py071",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is type hinting in Python?",
+    "expected_id": "py072",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is NumPy used for.",
+    "expected_id": "py073",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I create a NumPy array.",
+    "expected_id": "py074",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a Pandas DataFrame?",
+    "expected_id": "py075",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I read a CSV with Pandas.",
+    "expected_id": "py076",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I plot with Matplotlib.",
+    "expected_id": "py077",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is scikit-learn?",
+    "expected_id": "py078",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is a scikit-learn estimator.",
+    "expected_id": "py079",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is a train-test split.",
+    "expected_id": "py080",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is TF-IDF?",
+    "expected_id": "py081",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is cosine similarity.",
+    "expected_id": "py082",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is time complexity.",
+    "expected_id": "py083",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is space complexity?",
+    "expected_id": "py084",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand What is linear search.",
+    "expected_id": "py085",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is binary search.",
+    "expected_id": "py086",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How does bubble sort work?",
+    "expected_id": "py087",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How does selection sort work.",
+    "expected_id": "py088",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How does insertion sort work.",
+    "expected_id": "py089",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is a palindrome?",
+    "expected_id": "py090",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I reverse a list.",
+    "expected_id": "py091",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I find the maximum element in a list.",
+    "expected_id": "py092",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do I remove duplicates from a list?",
+    "expected_id": "py093",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I count word frequencies.",
+    "expected_id": "py094",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of What is the difference between / and // in Python.",
+    "expected_id": "py095",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use What is operator precedence?",
+    "expected_id": "py096",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I use membership operators.",
+    "expected_id": "py097",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Give me a practical explanation of How do I use identity operators.",
+    "expected_id": "py098",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "How should Python developers use How do I format strings in Python?",
+    "expected_id": "py099",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "I need to understand How do I split a string into words.",
+    "expected_id": "py100",
+    "type": "retrieval",
+    "split": "development"
+  },
+  {
+    "question": "Please explain How do I join strings for an engineering student.",
+    "expected_id": "py101",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is How do I sort a list and why does it matter?",
+    "expected_id": "py102",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of How do I copy a list.",
+    "expected_id": "py103",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain What is a list comprehension for an engineering student.",
+    "expected_id": "py104",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is How do I iterate through a dictionary and why does it matter?",
+    "expected_id": "py105",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of How do I merge dictionaries.",
+    "expected_id": "py106",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain What are positional-only and keyword-only parameters for an engineering student.",
+    "expected_id": "py107",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is What is functools.reduce and why does it matter?",
+    "expected_id": "py108",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of What is closure.",
+    "expected_id": "py109",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain What is composition for an engineering student.",
+    "expected_id": "py110",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is What is the difference between composition and inheritance and why does it matter?",
+    "expected_id": "py111",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of What is a property.",
+    "expected_id": "py112",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain What is exception chaining for an engineering student.",
+    "expected_id": "py113",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is How do I check whether a file exists and why does it matter?",
+    "expected_id": "py114",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of How do I use pathlib.",
+    "expected_id": "py115",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain What is an iterable for an engineering student.",
+    "expected_id": "py116",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is What is a package import path and why does it matter?",
+    "expected_id": "py117",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of What is a Pandas Series.",
+    "expected_id": "py118",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain How do I group rows in Pandas for an engineering student.",
+    "expected_id": "py119",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is How do I find all divisors of a number and why does it matter?",
+    "expected_id": "py120",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 1.",
+    "expected_id": "py121",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 2 for an engineering student.",
+    "expected_id": "py122",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 3 and why does it matter?",
+    "expected_id": "py123",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 4.",
+    "expected_id": "py124",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 5 for an engineering student.",
+    "expected_id": "py125",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 6 and why does it matter?",
+    "expected_id": "py126",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 7.",
+    "expected_id": "py127",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 8 for an engineering student.",
+    "expected_id": "py128",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 9 and why does it matter?",
+    "expected_id": "py129",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 10.",
+    "expected_id": "py130",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 11 for an engineering student.",
+    "expected_id": "py131",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 12 and why does it matter?",
+    "expected_id": "py132",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 13.",
+    "expected_id": "py133",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 14 for an engineering student.",
+    "expected_id": "py134",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 15 and why does it matter?",
+    "expected_id": "py135",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 16.",
+    "expected_id": "py136",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 17 for an engineering student.",
+    "expected_id": "py137",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 18 and why does it matter?",
+    "expected_id": "py138",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 19.",
+    "expected_id": "py139",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 20 for an engineering student.",
+    "expected_id": "py140",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 21 and why does it matter?",
+    "expected_id": "py141",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 22.",
+    "expected_id": "py142",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Practical Core Topic 23 for an engineering student.",
+    "expected_id": "py143",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Practical Core Topic 24 and why does it matter?",
+    "expected_id": "py144",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Practical Core Topic 25.",
+    "expected_id": "py145",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 1 for an engineering student.",
+    "expected_id": "py146",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 2 and why does it matter?",
+    "expected_id": "py147",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 3.",
+    "expected_id": "py148",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 4 for an engineering student.",
+    "expected_id": "py149",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 5 and why does it matter?",
+    "expected_id": "py150",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 6.",
+    "expected_id": "py151",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 7 for an engineering student.",
+    "expected_id": "py152",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 8 and why does it matter?",
+    "expected_id": "py153",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 9.",
+    "expected_id": "py154",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 10 for an engineering student.",
+    "expected_id": "py155",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 11 and why does it matter?",
+    "expected_id": "py156",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 12.",
+    "expected_id": "py157",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 13 for an engineering student.",
+    "expected_id": "py158",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 14 and why does it matter?",
+    "expected_id": "py159",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 15.",
+    "expected_id": "py160",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 16 for an engineering student.",
+    "expected_id": "py161",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 17 and why does it matter?",
+    "expected_id": "py162",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 18.",
+    "expected_id": "py163",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 19 for an engineering student.",
+    "expected_id": "py164",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 20 and why does it matter?",
+    "expected_id": "py165",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 21.",
+    "expected_id": "py166",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 22 for an engineering student.",
+    "expected_id": "py167",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Data Container Topic 23 and why does it matter?",
+    "expected_id": "py168",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Data Container Topic 24.",
+    "expected_id": "py169",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Data Container Topic 25 for an engineering student.",
+    "expected_id": "py170",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 1 and why does it matter?",
+    "expected_id": "py171",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 2.",
+    "expected_id": "py172",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 3 for an engineering student.",
+    "expected_id": "py173",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 4 and why does it matter?",
+    "expected_id": "py174",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 5.",
+    "expected_id": "py175",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 6 for an engineering student.",
+    "expected_id": "py176",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 7 and why does it matter?",
+    "expected_id": "py177",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 8.",
+    "expected_id": "py178",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 9 for an engineering student.",
+    "expected_id": "py179",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 10 and why does it matter?",
+    "expected_id": "py180",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 11.",
+    "expected_id": "py181",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 12 for an engineering student.",
+    "expected_id": "py182",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 13 and why does it matter?",
+    "expected_id": "py183",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 14.",
+    "expected_id": "py184",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 15 for an engineering student.",
+    "expected_id": "py185",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 16 and why does it matter?",
+    "expected_id": "py186",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 17.",
+    "expected_id": "py187",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 18 for an engineering student.",
+    "expected_id": "py188",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 19 and why does it matter?",
+    "expected_id": "py189",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 20.",
+    "expected_id": "py190",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 21 for an engineering student.",
+    "expected_id": "py191",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 22 and why does it matter?",
+    "expected_id": "py192",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Function Behavior Topic 23.",
+    "expected_id": "py193",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Function Behavior Topic 24 for an engineering student.",
+    "expected_id": "py194",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Function Behavior Topic 25 and why does it matter?",
+    "expected_id": "py195",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Object-Oriented Topic 1.",
+    "expected_id": "py196",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Object-Oriented Topic 2 for an engineering student.",
+    "expected_id": "py197",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is Object-Oriented Topic 3 and why does it matter?",
+    "expected_id": "py198",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Show the purpose and behavior of Object-Oriented Topic 4.",
+    "expected_id": "py199",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Please explain Object-Oriented Topic 5 for an engineering student.",
+    "expected_id": "py200",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How does Object-Oriented Topic 6 work in Python?",
+    "expected_id": "py201",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 7 with an example?",
+    "expected_id": "py202",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 8 important in Python?",
+    "expected_id": "py203",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 9 work in Python?",
+    "expected_id": "py204",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 10 with an example?",
+    "expected_id": "py205",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 11 important in Python?",
+    "expected_id": "py206",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 12 work in Python?",
+    "expected_id": "py207",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 13 with an example?",
+    "expected_id": "py208",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 14 important in Python?",
+    "expected_id": "py209",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 15 work in Python?",
+    "expected_id": "py210",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 16 with an example?",
+    "expected_id": "py211",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 17 important in Python?",
+    "expected_id": "py212",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 18 work in Python?",
+    "expected_id": "py213",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 19 with an example?",
+    "expected_id": "py214",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 20 important in Python?",
+    "expected_id": "py215",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 21 work in Python?",
+    "expected_id": "py216",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 22 with an example?",
+    "expected_id": "py217",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Object-Oriented Topic 23 important in Python?",
+    "expected_id": "py218",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Object-Oriented Topic 24 work in Python?",
+    "expected_id": "py219",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Object-Oriented Topic 25 with an example?",
+    "expected_id": "py220",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 1 important in Python?",
+    "expected_id": "py221",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 2 work in Python?",
+    "expected_id": "py222",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 3 with an example?",
+    "expected_id": "py223",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 4 important in Python?",
+    "expected_id": "py224",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 5 work in Python?",
+    "expected_id": "py225",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 6 with an example?",
+    "expected_id": "py226",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 7 important in Python?",
+    "expected_id": "py227",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 8 work in Python?",
+    "expected_id": "py228",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 9 with an example?",
+    "expected_id": "py229",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 10 important in Python?",
+    "expected_id": "py230",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 11 work in Python?",
+    "expected_id": "py231",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 12 with an example?",
+    "expected_id": "py232",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 13 important in Python?",
+    "expected_id": "py233",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 14 work in Python?",
+    "expected_id": "py234",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 15 with an example?",
+    "expected_id": "py235",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 16 important in Python?",
+    "expected_id": "py236",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 17 work in Python?",
+    "expected_id": "py237",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 18 with an example?",
+    "expected_id": "py238",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 19 important in Python?",
+    "expected_id": "py239",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 20 work in Python?",
+    "expected_id": "py240",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 21 with an example?",
+    "expected_id": "py241",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 22 important in Python?",
+    "expected_id": "py242",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Advanced Python Topic 23 work in Python?",
+    "expected_id": "py243",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Advanced Python Topic 24 with an example?",
+    "expected_id": "py244",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Advanced Python Topic 25 important in Python?",
+    "expected_id": "py245",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 1 work in Python?",
+    "expected_id": "py246",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 2 with an example?",
+    "expected_id": "py247",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 3 important in Python?",
+    "expected_id": "py248",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 4 work in Python?",
+    "expected_id": "py249",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 5 with an example?",
+    "expected_id": "py250",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 6 important in Python?",
+    "expected_id": "py251",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 7 work in Python?",
+    "expected_id": "py252",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 8 with an example?",
+    "expected_id": "py253",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 9 important in Python?",
+    "expected_id": "py254",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 10 work in Python?",
+    "expected_id": "py255",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 11 with an example?",
+    "expected_id": "py256",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 12 important in Python?",
+    "expected_id": "py257",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 13 work in Python?",
+    "expected_id": "py258",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 14 with an example?",
+    "expected_id": "py259",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 15 important in Python?",
+    "expected_id": "py260",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 16 work in Python?",
+    "expected_id": "py261",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 17 with an example?",
+    "expected_id": "py262",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 18 important in Python?",
+    "expected_id": "py263",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 19 work in Python?",
+    "expected_id": "py264",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 20 with an example?",
+    "expected_id": "py265",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 21 important in Python?",
+    "expected_id": "py266",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 22 work in Python?",
+    "expected_id": "py267",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Exception Handling Topic 23 with an example?",
+    "expected_id": "py268",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Exception Handling Topic 24 important in Python?",
+    "expected_id": "py269",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Exception Handling Topic 25 work in Python?",
+    "expected_id": "py270",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 1 with an example?",
+    "expected_id": "py271",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 2 important in Python?",
+    "expected_id": "py272",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 3 work in Python?",
+    "expected_id": "py273",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 4 with an example?",
+    "expected_id": "py274",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 5 important in Python?",
+    "expected_id": "py275",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 6 work in Python?",
+    "expected_id": "py276",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 7 with an example?",
+    "expected_id": "py277",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 8 important in Python?",
+    "expected_id": "py278",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 9 work in Python?",
+    "expected_id": "py279",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 10 with an example?",
+    "expected_id": "py280",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 11 important in Python?",
+    "expected_id": "py281",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 12 work in Python?",
+    "expected_id": "py282",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 13 with an example?",
+    "expected_id": "py283",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 14 important in Python?",
+    "expected_id": "py284",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 15 work in Python?",
+    "expected_id": "py285",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 16 with an example?",
+    "expected_id": "py286",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 17 important in Python?",
+    "expected_id": "py287",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 18 work in Python?",
+    "expected_id": "py288",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 19 with an example?",
+    "expected_id": "py289",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 20 important in Python?",
+    "expected_id": "py290",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 21 work in Python?",
+    "expected_id": "py291",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 22 with an example?",
+    "expected_id": "py292",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is File Handling Topic 23 important in Python?",
+    "expected_id": "py293",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does File Handling Topic 24 work in Python?",
+    "expected_id": "py294",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe File Handling Topic 25 with an example?",
+    "expected_id": "py295",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Module Or Environment Topic 1 important in Python?",
+    "expected_id": "py296",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Module Or Environment Topic 2 work in Python?",
+    "expected_id": "py297",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Could you describe Module Or Environment Topic 3 with an example?",
+    "expected_id": "py298",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why is Module Or Environment Topic 4 important in Python?",
+    "expected_id": "py299",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does Module Or Environment Topic 5 work in Python?",
+    "expected_id": "py300",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the most popular painting in the Louvre?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I cook vegetable pasta?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the weather in Mumbai?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who won the latest cricket championship?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain the causes of inflation.",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I replace a bicycle tire?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  }
+]

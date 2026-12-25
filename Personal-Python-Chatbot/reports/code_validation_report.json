@@ -1,0 +1,14 @@
+{
+  "total_entries": 245,
+  "counts": {
+    "executed_verified": 204,
+    "syntax_verified": 32,
+    "non_runnable_example": 6,
+    "shell_command": 3
+  },
+  "syntax_error_count": 0,
+  "syntax_errors": [],
+  "exec_failure_count": 0,
+  "exec_failures": [],
+  "deprecated_pattern_hits": []
+}

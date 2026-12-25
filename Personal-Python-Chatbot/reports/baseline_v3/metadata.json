@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "entry_count": 245,
+  "threshold": 0.33,
+  "retrieval_mode": "hybrid_tfidf_bm25",
+  "vectorizer": "FeatureUnion(TfidfVectorizer word 1-2, char_wb 3-5) + BM25",
+  "word_ngram_range": [
+    1,
+    2
+  ],
+  "char_ngram_range": [
+    3,
+    5
+  ],
+  "transformer_weights": {
+    "word": 1.15,
+    "char": 0.85
+  },
+  "ranking_weights": {
+    "tfidf": 0.55,
+    "bm25": 0.3,
+    "phrase": 0.15
+  },
+  "similarity": "cosine + okapi_bm25 + bounded_phrase_overlap",
+  "score_range": [
+    0.0,
+    1.0
+  ],
+  "score_semantics": "ranking_score (not a calibrated probability)",
+  "representation": "2x question + 2x topic + alternative_phrasings + related_questions + keywords + short_answer + subcategory + category",
+  "kb_sha256": "4fa9f0c1e0146c9ec1a2253f64df134b13110483bcb2906726e43a76cd337a5d"
+}

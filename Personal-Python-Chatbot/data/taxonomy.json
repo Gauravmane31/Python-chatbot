@@ -1,0 +1,117 @@
+{
+  "version": "2.0.0",
+  "categories": [
+    {
+      "id": "fundamentals",
+      "name": "Python Fundamentals",
+      "order": 1,
+      "level": "Beginner",
+      "description": "Core syntax, execution model, variables, types, operators, and truthiness."
+    },
+    {
+      "id": "control_flow",
+      "name": "Control Flow",
+      "order": 2,
+      "level": "Beginner",
+      "description": "Conditionals, loops, range, enumerate, zip, comprehensions, and pattern matching."
+    },
+    {
+      "id": "data_structures",
+      "name": "Data Structures",
+      "order": 3,
+      "level": "Beginner",
+      "description": "Strings, lists, tuples, sets, dicts, slicing, copying, hashability, and complexity."
+    },
+    {
+      "id": "functions",
+      "name": "Functions",
+      "order": 4,
+      "level": "Beginner",
+      "description": "Arguments, scope, LEGB, lambdas, recursion, closures, decorators, and typing."
+    },
+    {
+      "id": "oop",
+      "name": "Object-Oriented Programming",
+      "order": 5,
+      "level": "Intermediate",
+      "description": "Classes, inheritance, polymorphism, MRO, ABCs, dataclasses, and dunder methods."
+    },
+    {
+      "id": "exceptions",
+      "name": "Exceptions & Debugging",
+      "order": 6,
+      "level": "Beginner",
+      "description": "Error types, try/except/else/finally, custom exceptions, tracebacks, and debugging."
+    },
+    {
+      "id": "modules",
+      "name": "Modules & Packages",
+      "order": 7,
+      "level": "Intermediate",
+      "description": "Imports, packages, __main__, virtual environments, pip, and pyproject.toml."
+    },
+    {
+      "id": "files",
+      "name": "File Handling",
+      "order": 8,
+      "level": "Beginner",
+      "description": "Text and binary I/O, encodings, pathlib, CSV, JSON, pickle safety, and temp files."
+    },
+    {
+      "id": "iterators",
+      "name": "Iterators & Generators",
+      "order": 9,
+      "level": "Intermediate",
+      "description": "Iterable/iterator protocol, yield, generator expressions, lazy pipelines."
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced Python",
+      "order": 10,
+      "level": "Advanced",
+      "description": "Descriptors, metaclasses, memory management, GC, object model, and introspection."
+    },
+    {
+      "id": "concurrency",
+      "name": "Concurrency & Async",
+      "order": 11,
+      "level": "Advanced",
+      "description": "Threading, GIL, multiprocessing, locks, queues, futures, and asyncio."
+    },
+    {
+      "id": "stdlib",
+      "name": "Standard Library",
+      "order": 12,
+      "level": "Intermediate",
+      "description": "os, sys, math, datetime, collections, itertools, functools, re, logging, sqlite3, and more."
+    },
+    {
+      "id": "data_science",
+      "name": "Data Science & ML",
+      "order": 13,
+      "level": "Intermediate",
+      "description": "NumPy, Pandas, Matplotlib, SciPy, scikit-learn, PyTorch, TensorFlow, and NLP basics."
+    },
+    {
+      "id": "backend",
+      "name": "Backend & Web Development",
+      "order": 14,
+      "level": "Intermediate",
+      "description": "HTTP, REST, FastAPI, Flask, Pydantic, middleware, auth, SQL/ORM, and deployment."
+    },
+    {
+      "id": "engineering",
+      "name": "Testing & Software Engineering",
+      "order": 15,
+      "level": "Intermediate",
+      "description": "pytest, unittest, mocking, profiling, linting, type checking, CI, and clean code."
+    },
+    {
+      "id": "algorithms",
+      "name": "Algorithms & Interview Prep",
+      "order": 16,
+      "level": "Intermediate",
+      "description": "Big-O, searching, sorting, trees, graphs, DP, coding patterns, and interview traps."
+    }
+  ]
+}

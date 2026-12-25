@@ -1,0 +1,11 @@
+{
+  "kb_entry_count": 245,
+  "kb_load_ms": 3.569,
+  "retriever_cold_build_ms": 118.6,
+  "warm_query_median_ms": 2.777,
+  "warm_query_p95_ms": 2.989,
+  "warm_query_p99_ms": 3.349,
+  "api_chat_median_ms": 19.439,
+  "max_rss_kb": 210440,
+  "frontend_dist_bytes": 354289
+}

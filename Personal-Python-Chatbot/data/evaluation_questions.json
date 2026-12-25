@@ -1,0 +1,782 @@
+[
+  {
+    "question": "What is Python?",
+    "expected_id": "py001",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain how do i create a variable in python?",
+    "expected_id": "py002",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what are python data types",
+    "expected_id": "py003",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do I convert a string to an integer?",
+    "expected_id": "py004",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what arithmetic operators are available in python?",
+    "expected_id": "py005",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know how does python accept user input",
+    "expected_id": "py006",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do if, elif, and else work?",
+    "expected_id": "py007",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is the difference between for and while loops?",
+    "expected_id": "py008",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what does break do in a loop",
+    "expected_id": "py009",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What does continue do in a loop?",
+    "expected_id": "py010",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is pass in python?",
+    "expected_id": "py011",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what comparison and logical operators does python use",
+    "expected_id": "py012",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do I manipulate a Python string?",
+    "expected_id": "py013",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is string immutability?",
+    "expected_id": "py014",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is a python list",
+    "expected_id": "py015",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do I add items to a list?",
+    "expected_id": "py016",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain how do i remove items from a list?",
+    "expected_id": "py017",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is a tuple in python",
+    "expected_id": "py018",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is a set?",
+    "expected_id": "py019",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain how do i perform set union and intersection?",
+    "expected_id": "py020",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is a python dictionary",
+    "expected_id": "py021",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do I access dictionary values safely?",
+    "expected_id": "py022",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is slicing in python?",
+    "expected_id": "py023",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is mutable and immutable data",
+    "expected_id": "py024",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do I define a function?",
+    "expected_id": "py025",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is the difference between parameters and arguments?",
+    "expected_id": "py026",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know how do default arguments work",
+    "expected_id": "py027",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "How do keyword arguments work?",
+    "expected_id": "py028",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what is *args?",
+    "expected_id": "py029",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is **kwargs",
+    "expected_id": "py030",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is a lambda function?",
+    "expected_id": "py031",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain how does recursion work?",
+    "expected_id": "py032",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what is variable scope in python",
+    "expected_id": "py033",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What does return do?",
+    "expected_id": "py034",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "Can you explain what does map do?",
+    "expected_id": "py035",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "I want to know what does filter do",
+    "expected_id": "py036",
+    "type": "retrieval",
+    "split": "validation"
+  },
+  {
+    "question": "What is a class in Python?",
+    "expected_id": "py037",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is an object?",
+    "expected_id": "py038",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is __init__",
+    "expected_id": "py039",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is inheritance?",
+    "expected_id": "py040",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is polymorphism?",
+    "expected_id": "py041",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is encapsulation",
+    "expected_id": "py042",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is abstraction?",
+    "expected_id": "py043",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is method overriding?",
+    "expected_id": "py044",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is a class method",
+    "expected_id": "py045",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is a static method?",
+    "expected_id": "py046",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is an instance method?",
+    "expected_id": "py047",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is the difference between class and instance attributes",
+    "expected_id": "py048",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does try and except work?",
+    "expected_id": "py049",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is finally used for?",
+    "expected_id": "py050",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i raise an exception",
+    "expected_id": "py051",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I create a custom exception?",
+    "expected_id": "py052",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is else in a try statement?",
+    "expected_id": "py053",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know should i catch exception broadly",
+    "expected_id": "py054",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I read a text file?",
+    "expected_id": "py055",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i write a text file?",
+    "expected_id": "py056",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i append to a file",
+    "expected_id": "py057",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Why should I use a context manager for files?",
+    "expected_id": "py058",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i work with csv files?",
+    "expected_id": "py059",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i read and write json",
+    "expected_id": "py060",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is an iterator?",
+    "expected_id": "py061",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is a generator?",
+    "expected_id": "py062",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is a decorator",
+    "expected_id": "py063",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is a module?",
+    "expected_id": "py064",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is a python package?",
+    "expected_id": "py065",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know why should i use a virtual environment",
+    "expected_id": "py066",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is shallow copy?",
+    "expected_id": "py067",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is deep copy?",
+    "expected_id": "py068",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how does python memory management work",
+    "expected_id": "py069",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What are Python dunder methods?",
+    "expected_id": "py070",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is a context manager protocol?",
+    "expected_id": "py071",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is type hinting in python",
+    "expected_id": "py072",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is NumPy used for?",
+    "expected_id": "py073",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i create a numpy array?",
+    "expected_id": "py074",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is a pandas dataframe",
+    "expected_id": "py075",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I read a CSV with Pandas?",
+    "expected_id": "py076",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i plot with matplotlib?",
+    "expected_id": "py077",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is scikit-learn",
+    "expected_id": "py078",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is a scikit-learn estimator?",
+    "expected_id": "py079",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is a train-test split?",
+    "expected_id": "py080",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is tf-idf",
+    "expected_id": "py081",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is cosine similarity?",
+    "expected_id": "py082",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is time complexity?",
+    "expected_id": "py083",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is space complexity",
+    "expected_id": "py084",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is linear search?",
+    "expected_id": "py085",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is binary search?",
+    "expected_id": "py086",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how does bubble sort work",
+    "expected_id": "py087",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How does selection sort work?",
+    "expected_id": "py088",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how does insertion sort work?",
+    "expected_id": "py089",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is a palindrome",
+    "expected_id": "py090",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I reverse a list?",
+    "expected_id": "py091",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i find the maximum element in a list?",
+    "expected_id": "py092",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i remove duplicates from a list",
+    "expected_id": "py093",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I count word frequencies?",
+    "expected_id": "py094",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is the difference between / and // in python?",
+    "expected_id": "py095",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is operator precedence",
+    "expected_id": "py096",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I use membership operators?",
+    "expected_id": "py097",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i use identity operators?",
+    "expected_id": "py098",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i format strings in python",
+    "expected_id": "py099",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I split a string into words?",
+    "expected_id": "py100",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i join strings?",
+    "expected_id": "py101",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i sort a list",
+    "expected_id": "py102",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I copy a list?",
+    "expected_id": "py103",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is a list comprehension?",
+    "expected_id": "py104",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i iterate through a dictionary",
+    "expected_id": "py105",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I merge dictionaries?",
+    "expected_id": "py106",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what are positional-only and keyword-only parameters?",
+    "expected_id": "py107",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is functools.reduce",
+    "expected_id": "py108",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is closure?",
+    "expected_id": "py109",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is composition?",
+    "expected_id": "py110",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is the difference between composition and inheritance",
+    "expected_id": "py111",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is a property?",
+    "expected_id": "py112",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is exception chaining?",
+    "expected_id": "py113",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i check whether a file exists",
+    "expected_id": "py114",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "How do I use pathlib?",
+    "expected_id": "py115",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain what is an iterable?",
+    "expected_id": "py116",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know what is a package import path",
+    "expected_id": "py117",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is a Pandas Series?",
+    "expected_id": "py118",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "Can you explain how do i group rows in pandas?",
+    "expected_id": "py119",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "I want to know how do i find all divisors of a number",
+    "expected_id": "py120",
+    "type": "retrieval",
+    "split": "test"
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Who won the cricket world cup?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I repair a car engine?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is photosynthesis?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How much does a house cost?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain quantum mechanics",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What caused the second world war?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I cook biryani?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the stock market?",
+    "expected_id": null,
+    "type": "out_of_domain",
+    "split": "validation"
+  }
+]

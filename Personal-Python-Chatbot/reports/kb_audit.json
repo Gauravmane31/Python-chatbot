@@ -1,0 +1,59 @@
+{
+  "total_entries": 245,
+  "unique_ids": 245,
+  "duplicate_ids": 0,
+  "by_origin": {
+    "original_upgraded": 120,
+    "added_curated": 62,
+    "new_curated": 63
+  },
+  "by_quality_status": {
+    "verified": 225,
+    "needs_review": 20
+  },
+  "by_code_validation": {
+    "executed_verified": 204,
+    "syntax_verified": 32,
+    "non_runnable_example": 6,
+    "shell_command": 3
+  },
+  "by_difficulty": {
+    "Beginner": 86,
+    "Intermediate": 136,
+    "Advanced": 23
+  },
+  "by_category": {
+    "Advanced Python": 12,
+    "Algorithms & Interview Prep": 23,
+    "Backend & Web Development": 4,
+    "Concurrency & Async": 6,
+    "Control Flow": 10,
+    "Data Science & ML": 19,
+    "Data Structures": 31,
+    "Exceptions & Debugging": 22,
+    "File Handling": 14,
+    "Functions": 25,
+    "Iterators & Generators": 4,
+    "Modules & Packages": 10,
+    "Object-Oriented Programming": 27,
+    "Python Fundamentals": 17,
+    "Standard Library": 13,
+    "Testing & Software Engineering": 8
+  },
+  "placeholder_count": 0,
+  "placeholder_ids": [],
+  "exact_duplicate_questions": [],
+  "near_duplicate_pairs": [],
+  "missing_fields_count": 0,
+  "missing_fields": [],
+  "bad_categories_count": 0,
+  "bad_difficulties_count": 0,
+  "dangling_refs_count": 0,
+  "missing_code_count": 0,
+  "missing_output_count": 77,
+  "missing_source_url_count": 0,
+  "has_comparison_table": 7,
+  "has_time_complexity": 19,
+  "has_common_mistakes": 20,
+  "has_prerequisites": 29
+}

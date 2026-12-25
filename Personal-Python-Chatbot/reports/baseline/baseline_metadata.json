@@ -1,0 +1,15 @@
+{
+  "entry_count": 507,
+  "threshold": 0.34,
+  "vectorizer": "TfidfVectorizer",
+  "word_ngram_range": [
+    1,
+    2
+  ],
+  "char_ngram_range": [
+    3,
+    5
+  ],
+  "similarity": "cosine",
+  "representation": "question + keywords + related questions"
+}

@@ -1,0 +1,1775 @@
+[
+  {
+    "question": "what is python lsit",
+    "expected_id": "py015",
+    "acceptable_ids": [
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "waht is python",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "what is python'",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "development"
+  },
+  {
+    "question": "python",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "list",
+    "expected_id": "py015",
+    "acceptable_ids": [
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "tuple",
+    "expected_id": "py018",
+    "acceptable_ids": [
+      "py018"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "dictionary",
+    "expected_id": "py021",
+    "acceptable_ids": [
+      "py021"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "function",
+    "expected_id": "py025",
+    "acceptable_ids": [
+      "py025"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "loops",
+    "expected_id": "py008",
+    "acceptable_ids": [
+      "py008"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "development"
+  },
+  {
+    "question": "pythn",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "dictonary",
+    "expected_id": "py021",
+    "acceptable_ids": [
+      "py021"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "functon",
+    "expected_id": "py025",
+    "acceptable_ids": [
+      "py025"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "tupl",
+    "expected_id": "py018",
+    "acceptable_ids": [
+      "py018"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "development"
+  },
+  {
+    "question": "def add(x, items=[]):\n    items.append(x)",
+    "expected_id": "py458",
+    "acceptable_ids": [
+      "py458"
+    ],
+    "type": "retrieval",
+    "query_style": "code",
+    "split": "development"
+  },
+  {
+    "question": "python me list kya hoti hai",
+    "expected_id": "py015",
+    "acceptable_ids": [
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "development"
+  },
+  {
+    "question": "Explain python strings without mutating them",
+    "expected_id": "py014",
+    "acceptable_ids": [
+      "py014"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "development"
+  },
+  {
+    "question": "How do I make tomato soup?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Who won Wimbledon last year?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "Explain Angular directives",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "development"
+  },
+  {
+    "question": "What is the capital of Brazil?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "development"
+  },
+  {
+    "question": "What is Python?",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "what is a pyhton lsit?",
+    "expected_id": "py015",
+    "acceptable_ids": [
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "validation"
+  },
+  {
+    "question": "expalin decorater in python",
+    "expected_id": "py063",
+    "acceptable_ids": [
+      "py063"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "validation"
+  },
+  {
+    "question": "what is recusrion",
+    "expected_id": "py032",
+    "acceptable_ids": [
+      "py032",
+      "py461"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "validation"
+  },
+  {
+    "question": "genrator",
+    "expected_id": "py062",
+    "acceptable_ids": [
+      "py062",
+      "py470"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "validation"
+  },
+  {
+    "question": "asynco",
+    "expected_id": "py492",
+    "acceptable_ids": [
+      "py491",
+      "py492"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "validation"
+  },
+  {
+    "question": "what is python\"?",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "validation"
+  },
+  {
+    "question": "python tuple.",
+    "expected_id": "py018",
+    "acceptable_ids": [
+      "py018"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "validation"
+  },
+  {
+    "question": "variable",
+    "expected_id": "py002",
+    "acceptable_ids": [
+      "py002"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "class",
+    "expected_id": "py037",
+    "acceptable_ids": [
+      "py037"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "decorator",
+    "expected_id": "py063",
+    "acceptable_ids": [
+      "py063"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "gil",
+    "expected_id": "py489",
+    "acceptable_ids": [
+      "py489"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "mro",
+    "expected_id": "py464",
+    "acceptable_ids": [
+      "py464",
+      "py518"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "lambda",
+    "expected_id": "py031",
+    "acceptable_ids": [
+      "py031"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "dataclass",
+    "expected_id": "py465",
+    "acceptable_ids": [
+      "py465"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "*args",
+    "expected_id": "py029",
+    "acceptable_ids": [
+      "py029"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "**kwargs",
+    "expected_id": "py030",
+    "acceptable_ids": [
+      "py030"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "f-string",
+    "expected_id": "py450",
+    "acceptable_ids": [
+      "py450",
+      "py099"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "sqlite3",
+    "expected_id": "py547",
+    "acceptable_ids": [
+      "py547"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "validation"
+  },
+  {
+    "question": "Why do people choose Python for programming?",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "How can I turn text like '42' into a number?",
+    "expected_id": "py004",
+    "acceptable_ids": [
+      "py004"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Read a dict key safely without crashing",
+    "expected_id": "py022",
+    "acceptable_ids": [
+      "py022"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "How do you wrap a function to add logging around it?",
+    "expected_id": "py063",
+    "acceptable_ids": [
+      "py063"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Why use a with block when opening files?",
+    "expected_id": "py058",
+    "acceptable_ids": [
+      "py058",
+      "py472"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Keep project dependencies separate from global Python",
+    "expected_id": "py066",
+    "acceptable_ids": [
+      "py066",
+      "py487"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Why do inner lists change together after copy.copy?",
+    "expected_id": "py067",
+    "acceptable_ids": [
+      "py067"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Avoid sharing nested state when duplicating a list",
+    "expected_id": "py068",
+    "acceptable_ids": [
+      "py068"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "What executes only when a script runs directly?",
+    "expected_id": "py534",
+    "acceptable_ids": [
+      "py534"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "How to avoid SQL injection in sqlite3",
+    "expected_id": "py547",
+    "acceptable_ids": [
+      "py547"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "Search a sorted array in logarithmic time",
+    "expected_id": "py086",
+    "acceptable_ids": [
+      "py086"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "validation"
+  },
+  {
+    "question": "python me decorator kaise kaam karta hai",
+    "expected_id": "py063",
+    "acceptable_ids": [
+      "py063"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "validation"
+  },
+  {
+    "question": "is aur == me kya farak hai",
+    "expected_id": "py447",
+    "acceptable_ids": [
+      "py447",
+      "py098"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "validation"
+  },
+  {
+    "question": "dictionary kaise banate hain python me",
+    "expected_id": "py021",
+    "acceptable_ids": [
+      "py021"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "validation"
+  },
+  {
+    "question": "list comprehension ka matlab batao",
+    "expected_id": "py104",
+    "acceptable_ids": [
+      "py104"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "validation"
+  },
+  {
+    "question": "compare shallow copy and deep copy",
+    "expected_id": "py067",
+    "acceptable_ids": [
+      "py067",
+      "py068"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "validation"
+  },
+  {
+    "question": "difference between global and nonlocal",
+    "expected_id": "py515",
+    "acceptable_ids": [
+      "py515"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "validation"
+  },
+  {
+    "question": "for vs while loop when to use",
+    "expected_id": "py008",
+    "acceptable_ids": [
+      "py008"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "validation"
+  },
+  {
+    "question": "flask vs fastapi",
+    "expected_id": "py559",
+    "acceptable_ids": [
+      "py559"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "validation"
+  },
+  {
+    "question": "bfs vs dfs traversal",
+    "expected_id": "py567",
+    "acceptable_ids": [
+      "py567"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "validation"
+  },
+  {
+    "question": "AttributeError: 'NoneType' object has no attribute 'append'",
+    "expected_id": "py525",
+    "acceptable_ids": [
+      "py525"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "TypeError: can only concatenate str (not int) to str",
+    "expected_id": "py523",
+    "acceptable_ids": [
+      "py523"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "ValueError: invalid literal for int() with base 10",
+    "expected_id": "py524",
+    "acceptable_ids": [
+      "py524"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "KeyError: 'username'",
+    "expected_id": "py526",
+    "acceptable_ids": [
+      "py526"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "IndexError: list index out of range",
+    "expected_id": "py527",
+    "acceptable_ids": [
+      "py527"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "UnboundLocalError: cannot access local variable",
+    "expected_id": "py530",
+    "acceptable_ids": [
+      "py530"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "validation"
+  },
+  {
+    "question": "How do I bake a chocolate cake at home?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What is the capital city of Japan?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Explain photosynthesis in plants.",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How do I fix a leaking kitchen faucet?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Current weather forecast for Delhi",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Best restaurants in Paris",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "What caused inflation in 2023?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Symptoms of seasonal flu",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "Who wrote the novel 1984?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "validation"
+  },
+  {
+    "question": "How to create useEffect hooks in React?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "validation"
+  },
+  {
+    "question": "Configure Spring Boot security filters",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "validation"
+  },
+  {
+    "question": "Kubernetes pod horizontal autoscaling yaml",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "validation"
+  },
+  {
+    "question": "Fix borrow checker lifetime error in Rust",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "validation"
+  },
+  {
+    "question": "How do JavaScript promises and CSS flexbox work?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "validation"
+  },
+  {
+    "question": "what is pytohn",
+    "expected_id": "py001",
+    "acceptable_ids": [
+      "py001"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "explain inheretance",
+    "expected_id": "py040",
+    "acceptable_ids": [
+      "py040"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "polymorfism example in python",
+    "expected_id": "py041",
+    "acceptable_ids": [
+      "py041"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "what is list comprehensons",
+    "expected_id": "py104",
+    "acceptable_ids": [
+      "py104"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "virtual envirnoment python",
+    "expected_id": "py066",
+    "acceptable_ids": [
+      "py066",
+      "py487"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "genrator expression memory python",
+    "expected_id": "py537",
+    "acceptable_ids": [
+      "py537",
+      "py062"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "fucntion in pythn'",
+    "expected_id": "py025",
+    "acceptable_ids": [
+      "py025"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "what is dictionry",
+    "expected_id": "py021",
+    "acceptable_ids": [
+      "py021"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "explain tupl",
+    "expected_id": "py018",
+    "acceptable_ids": [
+      "py018"
+    ],
+    "type": "retrieval",
+    "query_style": "typo",
+    "split": "test"
+  },
+  {
+    "question": "explain list'",
+    "expected_id": "py015",
+    "acceptable_ids": [
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "test"
+  },
+  {
+    "question": "what is dictionary!!",
+    "expected_id": "py021",
+    "acceptable_ids": [
+      "py021"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "test"
+  },
+  {
+    "question": "python exception handling?",
+    "expected_id": "py049",
+    "acceptable_ids": [
+      "py049"
+    ],
+    "type": "retrieval",
+    "query_style": "punctuation",
+    "split": "test"
+  },
+  {
+    "question": "set",
+    "expected_id": "py019",
+    "acceptable_ids": [
+      "py019"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "string",
+    "expected_id": "py013",
+    "acceptable_ids": [
+      "py013"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "oop",
+    "expected_id": "py037",
+    "acceptable_ids": [
+      "py037"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "iterator",
+    "expected_id": "py061",
+    "acceptable_ids": [
+      "py061"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "exception",
+    "expected_id": "py049",
+    "acceptable_ids": [
+      "py049"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "duck typing",
+    "expected_id": "py539",
+    "acceptable_ids": [
+      "py539"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "itertools",
+    "expected_id": "py542",
+    "acceptable_ids": [
+      "py542"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "pathlib",
+    "expected_id": "py115",
+    "acceptable_ids": [
+      "py115"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "logging levels",
+    "expected_id": "py497",
+    "acceptable_ids": [
+      "py497"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "sliding window",
+    "expected_id": "py564",
+    "acceptable_ids": [
+      "py564"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "timsort",
+    "expected_id": "py565",
+    "acceptable_ids": [
+      "py565"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "tf-idf",
+    "expected_id": "py081",
+    "acceptable_ids": [
+      "py081"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "cosine similarity",
+    "expected_id": "py082",
+    "acceptable_ids": [
+      "py082"
+    ],
+    "type": "retrieval",
+    "query_style": "short",
+    "split": "test"
+  },
+  {
+    "question": "How does Python convert source text into bytecode before running it?",
+    "expected_id": "py446",
+    "acceptable_ids": [
+      "py446"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Which objects count as false in an if condition?",
+    "expected_id": "py451",
+    "acceptable_ids": [
+      "py451"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "What order does Python search variable names inside nested functions?",
+    "expected_id": "py460",
+    "acceptable_ids": [
+      "py460"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How does an inner function remember values after its outer function returns?",
+    "expected_id": "py109",
+    "acceptable_ids": [
+      "py109",
+      "py459"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "What is the difference between creating an instance and initializing it?",
+    "expected_id": "py463",
+    "acceptable_ids": [
+      "py463"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How do you iterate with both index and item cleanly?",
+    "expected_id": "py512",
+    "acceptable_ids": [
+      "py512"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "When does an else block attached to a for loop execute?",
+    "expected_id": "py513",
+    "acceptable_ids": [
+      "py513"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Why should you never load untrusted pickle files?",
+    "expected_id": "py482",
+    "acceptable_ids": [
+      "py482"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How to read huge multi-gigabyte text files without running out of RAM",
+    "expected_id": "py505",
+    "acceptable_ids": [
+      "py505"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How do you make a custom class work with the + operator?",
+    "expected_id": "py520",
+    "acceptable_ids": [
+      "py520"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Enforce that subclasses implement a required method",
+    "expected_id": "py519",
+    "acceptable_ids": [
+      "py519"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Pass extra configuration arguments into a decorator",
+    "expected_id": "py516",
+    "acceptable_ids": [
+      "py516"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Save memory by evaluating sequences lazily one item at a time",
+    "expected_id": "py537",
+    "acceptable_ids": [
+      "py062",
+      "py537"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "What happens when two threads increment a shared counter without a lock?",
+    "expected_id": "py493",
+    "acceptable_ids": [
+      "py493"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How does NumPy add a 1D vector to every row of a 2D matrix?",
+    "expected_id": "py552",
+    "acceptable_ids": [
+      "py552"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Stop data leakage when scaling features before model training",
+    "expected_id": "py554",
+    "acceptable_ids": [
+      "py554"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Group rows and sum values in a table using Pandas",
+    "expected_id": "py119",
+    "acceptable_ids": [
+      "py119"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Combine two DataFrames on a shared ID column and fill NaNs",
+    "expected_id": "py553",
+    "acceptable_ids": [
+      "py553"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Automatically validate JSON request bodies in a Python API",
+    "expected_id": "py558",
+    "acceptable_ids": [
+      "py558"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Memoize recursive calls to speed up Fibonacci",
+    "expected_id": "py543",
+    "acceptable_ids": [
+      "py543"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Double-ended queue with O(1) pop from left side",
+    "expected_id": "py541",
+    "acceptable_ids": [
+      "py541"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Find all pairs of indices in an array that sum to a target",
+    "expected_id": "py507",
+    "acceptable_ids": [
+      "py507"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Check whether two words contain the exact same letters",
+    "expected_id": "py503",
+    "acceptable_ids": [
+      "py503"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Measure which Python function is taking the most CPU time",
+    "expected_id": "py500",
+    "acceptable_ids": [
+      "py500"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Re-raise a converted exception without losing the root cause",
+    "expected_id": "py113",
+    "acceptable_ids": [
+      "py113",
+      "py478"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How to inspect and pause code execution line by line",
+    "expected_id": "py533",
+    "acceptable_ids": [
+      "py533"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "What are HTTP 201, 404, and 422 status codes?",
+    "expected_id": "py557",
+    "acceptable_ids": [
+      "py557"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Generate temporary directories that clean up automatically",
+    "expected_id": "py549",
+    "acceptable_ids": [
+      "py549"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How do you preserve original insertion order while removing duplicates?",
+    "expected_id": "py093",
+    "acceptable_ids": [
+      "py093"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How does CPython handle objects that reference each other in a cycle?",
+    "expected_id": "py476",
+    "acceptable_ids": [
+      "py476"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Why does a list grow faster than one slot at a time when appending?",
+    "expected_id": "py509",
+    "acceptable_ids": [
+      "py509"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Handle file pointers with seek and tell",
+    "expected_id": "py536",
+    "acceptable_ids": [
+      "py536"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "How do pyproject.toml files describe Python packages?",
+    "expected_id": "py488",
+    "acceptable_ids": [
+      "py488"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Run the same pytest function against ten input cases",
+    "expected_id": "py561",
+    "acceptable_ids": [
+      "py561"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Check if a word reads the same backward and forward",
+    "expected_id": "py090",
+    "acceptable_ids": [
+      "py090"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "Explain PEP 8 naming and code quality linters like ruff and mypy",
+    "expected_id": "py562",
+    "acceptable_ids": [
+      "py562"
+    ],
+    "type": "retrieval",
+    "query_style": "paraphrase",
+    "split": "test"
+  },
+  {
+    "question": "python me list aur tuple me kya farak hai",
+    "expected_id": "py508",
+    "acceptable_ids": [
+      "py508",
+      "py018",
+      "py015"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "test"
+  },
+  {
+    "question": "threading aur multiprocessing me kya antar hai",
+    "expected_id": "py540",
+    "acceptable_ids": [
+      "py540"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "test"
+  },
+  {
+    "question": "generator kya hota hai python me",
+    "expected_id": "py062",
+    "acceptable_ids": [
+      "py062",
+      "py470"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "test"
+  },
+  {
+    "question": "exception handling kaise kare python me",
+    "expected_id": "py049",
+    "acceptable_ids": [
+      "py049"
+    ],
+    "type": "retrieval",
+    "query_style": "hinglish",
+    "split": "test"
+  },
+  {
+    "question": "list vs tuple vs set vs dict",
+    "expected_id": "py508",
+    "acceptable_ids": [
+      "py508"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "threading vs multiprocessing vs asyncio",
+    "expected_id": "py540",
+    "acceptable_ids": [
+      "py540"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "pytorch vs tensorflow",
+    "expected_id": "py555",
+    "acceptable_ids": [
+      "py555"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "composition vs aggregation vs inheritance",
+    "expected_id": "py521",
+    "acceptable_ids": [
+      "py521",
+      "py111"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "dynamic programming vs backtracking",
+    "expected_id": "py568",
+    "acceptable_ids": [
+      "py568"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "os vs sys module",
+    "expected_id": "py545",
+    "acceptable_ids": [
+      "py545"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "merge sort vs quick sort",
+    "expected_id": "py565",
+    "acceptable_ids": [
+      "py565"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "comments vs docstrings",
+    "expected_id": "py449",
+    "acceptable_ids": [
+      "py449"
+    ],
+    "type": "retrieval",
+    "query_style": "comparison",
+    "split": "test"
+  },
+  {
+    "question": "grid = [[0]*2]*3; grid[0][0] = 9",
+    "expected_id": "py569",
+    "acceptable_ids": [
+      "py569"
+    ],
+    "type": "retrieval",
+    "query_style": "code",
+    "split": "test"
+  },
+  {
+    "question": "if __name__ == '__main__':",
+    "expected_id": "py534",
+    "acceptable_ids": [
+      "py534"
+    ],
+    "type": "retrieval",
+    "query_style": "code",
+    "split": "test"
+  },
+  {
+    "question": "what is the output of [lambda: i for i in range(3)]",
+    "expected_id": "py569",
+    "acceptable_ids": [
+      "py569"
+    ],
+    "type": "retrieval",
+    "query_style": "code",
+    "split": "test"
+  },
+  {
+    "question": "super() diamond inheritance multiple bases",
+    "expected_id": "py518",
+    "acceptable_ids": [
+      "py518",
+      "py464"
+    ],
+    "type": "retrieval",
+    "query_style": "code",
+    "split": "test"
+  },
+  {
+    "question": "NameError: name 'foo' is not defined",
+    "expected_id": "py528",
+    "acceptable_ids": [
+      "py528"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "test"
+  },
+  {
+    "question": "ModuleNotFoundError: No module named 'requests'",
+    "expected_id": "py531",
+    "acceptable_ids": [
+      "py531"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "test"
+  },
+  {
+    "question": "IndentationError: unexpected indent",
+    "expected_id": "py529",
+    "acceptable_ids": [
+      "py529"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "test"
+  },
+  {
+    "question": "RecursionError: maximum recursion depth exceeded",
+    "expected_id": "py532",
+    "acceptable_ids": [
+      "py532"
+    ],
+    "type": "retrieval",
+    "query_style": "error",
+    "split": "test"
+  },
+  {
+    "question": "Big-O time complexity of Python list dict set operations",
+    "expected_id": "py570",
+    "acceptable_ids": [
+      "py570",
+      "py083"
+    ],
+    "type": "retrieval",
+    "query_style": "complexity",
+    "split": "test"
+  },
+  {
+    "question": "time complexity of binary search",
+    "expected_id": "py086",
+    "acceptable_ids": [
+      "py086",
+      "py083"
+    ],
+    "type": "retrieval",
+    "query_style": "complexity",
+    "split": "test"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I change a flat car tire?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Give me a biryani recipe with basmati rice",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the distance from Earth to Mars?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do stock options work in finance?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Best tourist places to visit in Switzerland",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What year did World War II end?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Explain Einstein's theory of general relativity",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How to renew a passport in India?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Latest NBA basketball playoff scores",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "How do I train my golden retriever puppy?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "What is the boiling point of mercury?",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "out_of_domain",
+    "split": "test"
+  },
+  {
+    "question": "Build an Android UI with Kotlin and Compose",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "How to deploy microservices with Terraform and Kubernetes",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "Write a Solidity smart contract for NFT minting",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "Unity C# rigidbody collision detection",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "How to style a responsive navbar with CSS flexbox",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "Laravel PHP Eloquent relationships tutorial",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "Node.js Express middleware for session cookies",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  },
+  {
+    "question": "Angular RxJS observables vs Svelte stores",
+    "expected_id": null,
+    "acceptable_ids": [],
+    "type": "out_of_domain",
+    "query_style": "unsupported_tech",
+    "split": "test"
+  }
+]

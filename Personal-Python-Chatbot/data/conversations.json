@@ -1,0 +1,4219 @@
+[
+  {
+    "id": "9c2538a6-20b7-4009-afb9-7d8ceac7abeb",
+    "title": "Why are mutable default arguments dangerous?",
+    "created_at": "2026-12-21T17:08:54.119122+00:00",
+    "updated_at": "2026-12-21T17:08:54.119122+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why are mutable default arguments dangerous?",
+        "timestamp": "2026-12-21T17:08:54.119122+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A mutable default is created once and shared by every call that omits that argument.\n\nThis can leak state between calls. Use None and create the mutable object inside the function.",
+        "response": {
+          "conversation_id": "9c2538a6-20b7-4009-afb9-7d8ceac7abeb",
+          "accepted": true,
+          "rejection_reason": null,
+          "answer": "A mutable default is created once and shared by every call that omits that argument.\n\nThis can leak state between calls. Use None and create the mutable object inside the function.",
+          "short_answer": "A mutable default is created once and shared by every call that omits that argument.",
+          "beginner_explanation": "A mutable default is created once and shared by every call that omits that argument.",
+          "explanation": "This can leak state between calls. Use None and create the mutable object inside the function.",
+          "score": 0.6343,
+          "raw_tfidf": 0.5877,
+          "bm25_score": 25.9366,
+          "phrase_overlap": 0.45,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "general",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": "Why are mutable default arguments dangerous?",
+          "topic": "Mutable default arguments",
+          "category": "Functions",
+          "subcategory": "Arguments",
+          "difficulty": "Intermediate",
+          "python_version": "Python 3.12+",
+          "code_example": "def bad_add(x, items=[]):\n    items.append(x)\n    return items\n\ndef good_add(x, items=None):\n    if items is None:\n        items = []\n    items.append(x)\n    return items\n\nprint('bad:', bad_add(1), bad_add(2))\nprint('good:', good_add(1), good_add(2))",
+          "expected_output": "bad: [1] [1, 2]\ngood: [1] [2]",
+          "code_explanation": "",
+          "code_validation": "executed_verified",
+          "quality_status": "verified",
+          "comparison_table": null,
+          "time_complexity": null,
+          "common_mistakes": [],
+          "prerequisites": [],
+          "related_entries": [],
+          "source": {
+            "name": "Python documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py458",
+          "source_id": "py458",
+          "matches": [
+            {
+              "id": "py458",
+              "question": "Why are mutable default arguments dangerous?",
+              "topic": "Mutable default arguments",
+              "category": "Functions",
+              "difficulty": "Intermediate",
+              "score": 0.6343,
+              "raw_tfidf": 0.5877,
+              "bm25_score": 25.9366,
+              "bm25_norm": 0.8121,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py458",
+                "question": "Why are mutable default arguments dangerous?",
+                "topic": "Mutable default arguments",
+                "category": "Functions",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py027",
+              "question": "How do default arguments work?",
+              "topic": "How do default arguments work",
+              "category": "Functions",
+              "difficulty": "Beginner",
+              "score": 0.3984,
+              "raw_tfidf": 0.3388,
+              "bm25_score": 14.4688,
+              "bm25_norm": 0.7069,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py027",
+                "question": "How do default arguments work?",
+                "topic": "How do default arguments work",
+                "category": "Functions",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py563",
+              "question": "What are the most common Python anti-patterns to avoid?",
+              "topic": "Common Python anti-patterns",
+              "category": "Testing & Software Engineering",
+              "difficulty": "Intermediate",
+              "score": 0.2887,
+              "raw_tfidf": 0.1686,
+              "bm25_score": 11.2938,
+              "bm25_norm": 0.6531,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py563",
+                "question": "What are the most common Python anti-patterns to avoid?",
+                "topic": "Common Python anti-patterns",
+                "category": "Testing & Software Engineering",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [
+            "Mutable default arguments",
+            "Arguments"
+          ],
+          "follow_up_suggestions": [
+            "Explain it simpler"
+          ],
+          "latency_ms": 6.066
+        },
+        "timestamp": "2026-12-21T17:08:54.119122+00:00"
+      }
+    ]
+  },
+  {
+    "id": "b50a45fe-ee2d-46d1-8db6-af32a5090d74",
+    "title": "what is python lsit",
+    "created_at": "2026-12-21T17:04:12.649952+00:00",
+    "updated_at": "2026-12-21T17:04:12.649952+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what is python lsit",
+        "timestamp": "2026-12-21T17:04:12.649952+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "b50a45fe-ee2d-46d1-8db6-af32a5090d74",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.1329,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "definition",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py001",
+              "question": "What is Python?",
+              "topic": "Introduction to Python",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.1329,
+              "raw_tfidf": 0.2416,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py001",
+                "question": "What is Python?",
+                "topic": "Introduction to Python",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py037",
+              "question": "What is a class in Python?",
+              "topic": "What is a class in Python",
+              "category": "Object-Oriented Programming",
+              "difficulty": "Beginner",
+              "score": 0.0872,
+              "raw_tfidf": 0.1585,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py037",
+                "question": "What is a class in Python?",
+                "topic": "What is a class in Python",
+                "category": "Object-Oriented Programming",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py023",
+              "question": "What is slicing in Python?",
+              "topic": "What is slicing in Python",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.0768,
+              "raw_tfidf": 0.1396,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py023",
+                "question": "What is slicing in Python?",
+                "topic": "What is slicing in Python",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 9.264
+        },
+        "timestamp": "2026-12-21T17:04:12.649952+00:00"
+      }
+    ]
+  },
+  {
+    "id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+    "title": "what is python lsit",
+    "created_at": "2026-12-21T16:49:59.532910+00:00",
+    "updated_at": "2026-12-21T16:51:49.171331+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what is python lsit",
+        "timestamp": "2026-12-21T16:49:59.532910+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.1329,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "definition",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py001",
+              "question": "What is Python?",
+              "topic": "Introduction to Python",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.1329,
+              "raw_tfidf": 0.2416,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py001",
+                "question": "What is Python?",
+                "topic": "Introduction to Python",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py037",
+              "question": "What is a class in Python?",
+              "topic": "What is a class in Python",
+              "category": "Object-Oriented Programming",
+              "difficulty": "Beginner",
+              "score": 0.0872,
+              "raw_tfidf": 0.1585,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py037",
+                "question": "What is a class in Python?",
+                "topic": "What is a class in Python",
+                "category": "Object-Oriented Programming",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py023",
+              "question": "What is slicing in Python?",
+              "topic": "What is slicing in Python",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.0768,
+              "raw_tfidf": 0.1396,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py023",
+                "question": "What is slicing in Python?",
+                "topic": "What is slicing in Python",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 11.175
+        },
+        "timestamp": "2026-12-21T16:49:59.532910+00:00"
+      },
+      {
+        "role": "user",
+        "content": "waht is python",
+        "timestamp": "2026-12-21T16:50:06.455059+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.1197,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "general",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py001",
+              "question": "What is Python?",
+              "topic": "Introduction to Python",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.1197,
+              "raw_tfidf": 0.2177,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py001",
+                "question": "What is Python?",
+                "topic": "Introduction to Python",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py447",
+              "question": "What is the difference between is and ==?",
+              "topic": "is vs ==",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.0695,
+              "raw_tfidf": 0.0514,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.275,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py447",
+                "question": "What is the difference between is and ==?",
+                "topic": "is vs ==",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py542",
+              "question": "What is Python's itertools module used for?",
+              "topic": "itertools (chain, product, combinations, islice)",
+              "category": "Standard Library",
+              "difficulty": "Intermediate",
+              "score": 0.0587,
+              "raw_tfidf": 0.1068,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py542",
+                "question": "What is Python's itertools module used for?",
+                "topic": "itertools (chain, product, combinations, islice)",
+                "category": "Standard Library",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 5.747
+        },
+        "timestamp": "2026-12-21T16:50:06.455059+00:00"
+      },
+      {
+        "role": "user",
+        "content": "what is python'",
+        "timestamp": "2026-12-21T16:50:10.097206+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.2067,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "definition",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py001",
+              "question": "What is Python?",
+              "topic": "Introduction to Python",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.2067,
+              "raw_tfidf": 0.2532,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py001",
+                "question": "What is Python?",
+                "topic": "Introduction to Python",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py542",
+              "question": "What is Python's itertools module used for?",
+              "topic": "itertools (chain, product, combinations, islice)",
+              "category": "Standard Library",
+              "difficulty": "Intermediate",
+              "score": 0.1372,
+              "raw_tfidf": 0.1267,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py542",
+                "question": "What is Python's itertools module used for?",
+                "topic": "itertools (chain, product, combinations, islice)",
+                "category": "Standard Library",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py447",
+              "question": "What is the difference between is and ==?",
+              "topic": "is vs ==",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.1295,
+              "raw_tfidf": 0.0855,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.55,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py447",
+                "question": "What is the difference between is and ==?",
+                "topic": "is vs ==",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 4.642
+        },
+        "timestamp": "2026-12-21T16:50:10.097206+00:00"
+      },
+      {
+        "role": "user",
+        "content": "python",
+        "timestamp": "2026-12-21T16:50:16.518367+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.1418,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "general",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py015",
+              "question": "What is a Python list?",
+              "topic": "Python lists",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.1418,
+              "raw_tfidf": 0.1351,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py015",
+                "question": "What is a Python list?",
+                "topic": "Python lists",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py064",
+              "question": "What is a module?",
+              "topic": "Python modules",
+              "category": "Modules & Packages",
+              "difficulty": "Beginner",
+              "score": 0.1403,
+              "raw_tfidf": 0.1324,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py064",
+                "question": "What is a module?",
+                "topic": "Python modules",
+                "category": "Modules & Packages",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py037",
+              "question": "What is a class in Python?",
+              "topic": "What is a class in Python",
+              "category": "Object-Oriented Programming",
+              "difficulty": "Beginner",
+              "score": 0.1382,
+              "raw_tfidf": 0.1286,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.45,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py037",
+                "question": "What is a class in Python?",
+                "topic": "What is a class in Python",
+                "category": "Object-Oriented Programming",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 5.31
+        },
+        "timestamp": "2026-12-21T16:50:16.518367+00:00"
+      },
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-21T16:50:26.730878+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.\n\nLists are dynamic arrays of object references. They preserve insertion order, allow duplicates, support mixed types, and allow O(1) indexed access and amortized O(1) append.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": true,
+          "rejection_reason": null,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.\n\nLists are dynamic arrays of object references. They preserve insertion order, allow duplicates, support mixed types, and allow O(1) indexed access and amortized O(1) append.",
+          "short_answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "beginner_explanation": "A list is an ordered, changeable collection written with square brackets, like a shopping list you can add to or edit.",
+          "explanation": "Lists are dynamic arrays of object references. They preserve insertion order, allow duplicates, support mixed types, and allow O(1) indexed access and amortized O(1) append.",
+          "score": 0.5197,
+          "raw_tfidf": 0.4175,
+          "bm25_score": 5.2526,
+          "phrase_overlap": 1.0,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "definition",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": "What is a Python list?",
+          "topic": "Python lists",
+          "category": "Data Structures",
+          "subcategory": "Lists",
+          "difficulty": "Beginner",
+          "python_version": "Python 3.12+",
+          "code_example": "fruits = ['apple', 'banana']\nfruits.append('cherry')\nprint(fruits, fruits[0])",
+          "expected_output": "['apple', 'banana', 'cherry'] apple",
+          "code_explanation": "",
+          "code_validation": "executed_verified",
+          "quality_status": "verified",
+          "comparison_table": null,
+          "time_complexity": "Index: O(1) | Append: amortized O(1) | Insert/Delete middle: O(n) | Search: O(n)",
+          "common_mistakes": [
+            "Modifying a list while iterating over it directly.",
+            "Using a list as a default function argument."
+          ],
+          "prerequisites": [
+            {
+              "id": "py002",
+              "topic": "Variables and naming",
+              "question": "How do I create a variable in Python?"
+            },
+            {
+              "id": "py003",
+              "topic": "Built-in data types",
+              "question": "What are Python data types?"
+            }
+          ],
+          "related_entries": [
+            {
+              "id": "py018",
+              "topic": "Python tuples",
+              "question": "What is a tuple in Python?"
+            },
+            {
+              "id": "py016",
+              "topic": "How do I add items to a list",
+              "question": "How do I add items to a list?"
+            },
+            {
+              "id": "py017",
+              "topic": "How do I remove items from a list",
+              "question": "How do I remove items from a list?"
+            },
+            {
+              "id": "py104",
+              "topic": "List comprehensions",
+              "question": "What is a list comprehension?"
+            },
+            {
+              "id": "py508",
+              "topic": "List vs tuple vs set vs dict",
+              "question": "What is the difference between a list, tuple, set, and dictionary in Python?"
+            }
+          ],
+          "source": {
+            "name": "Python Documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py015",
+          "source_id": "py015",
+          "matches": [
+            {
+              "id": "py015",
+              "question": "What is a Python list?",
+              "topic": "Python lists",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.5197,
+              "raw_tfidf": 0.4175,
+              "bm25_score": 5.2526,
+              "bm25_norm": 0.4668,
+              "phrase_overlap": 1.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py015",
+                "question": "What is a Python list?",
+                "topic": "Python lists",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py102",
+              "question": "How do I sort a list?",
+              "topic": "How do I sort a list",
+              "category": "Data Structures",
+              "difficulty": "Intermediate",
+              "score": 0.3298,
+              "raw_tfidf": 0.1964,
+              "bm25_score": 5.1977,
+              "bm25_norm": 0.4642,
+              "phrase_overlap": 0.55,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py102",
+                "question": "How do I sort a list?",
+                "topic": "How do I sort a list",
+                "category": "Data Structures",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py103",
+              "question": "How do I copy a list?",
+              "topic": "How do I copy a list",
+              "category": "Data Structures",
+              "difficulty": "Intermediate",
+              "score": 0.3173,
+              "raw_tfidf": 0.1787,
+              "bm25_score": 5.0099,
+              "bm25_norm": 0.455,
+              "phrase_overlap": 0.55,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py103",
+                "question": "How do I copy a list?",
+                "topic": "How do I copy a list",
+                "category": "Data Structures",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [
+            "Python lists",
+            "Lists"
+          ],
+          "follow_up_suggestions": [
+            "Common mistakes?",
+            "What about Python tuples?",
+            "Explain it simpler",
+            "Time complexity?"
+          ],
+          "latency_ms": 5.84
+        },
+        "timestamp": "2026-12-21T16:50:26.730878+00:00"
+      },
+      {
+        "role": "user",
+        "content": "tuple",
+        "timestamp": "2026-12-21T16:50:32.467742+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.\n\nTuples are immutable sequences, typically used for fixed records, multiple return values, and dictionary keys (when all elements are hashable). A single-element tuple requires a trailing comma: (42,).",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": true,
+          "rejection_reason": null,
+          "answer": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.\n\nTuples are immutable sequences, typically used for fixed records, multiple return values, and dictionary keys (when all elements are hashable). A single-element tuple requires a trailing comma: (42,).",
+          "short_answer": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.",
+          "beginner_explanation": "A tuple is like a locked list: ordered items grouped together that cannot be reassigned after creation.",
+          "explanation": "Tuples are immutable sequences, typically used for fixed records, multiple return values, and dictionary keys (when all elements are hashable). A single-element tuple requires a trailing comma: (42,).",
+          "score": 0.5184,
+          "raw_tfidf": 0.3588,
+          "bm25_score": 7.9615,
+          "phrase_overlap": 1.0,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "general",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": "What is a tuple in Python?",
+          "topic": "Python tuples",
+          "category": "Data Structures",
+          "subcategory": "Tuples",
+          "difficulty": "Beginner",
+          "python_version": "Python 3.12+",
+          "code_example": "point = (3, 4)\nx, y = point\nsingle = (42,)\nprint(x, y, type(single).__name__)",
+          "expected_output": "3 4 tuple",
+          "code_explanation": "",
+          "code_validation": "executed_verified",
+          "quality_status": "verified",
+          "comparison_table": null,
+          "time_complexity": null,
+          "common_mistakes": [
+            "Writing (42) instead of (42,)—without the comma it is just an int.",
+            "Thinking a tuple containing a mutable list makes the list immutable."
+          ],
+          "prerequisites": [
+            {
+              "id": "py015",
+              "topic": "Python lists",
+              "question": "What is a Python list?"
+            }
+          ],
+          "related_entries": [
+            {
+              "id": "py015",
+              "topic": "Python lists",
+              "question": "What is a Python list?"
+            },
+            {
+              "id": "py508",
+              "topic": "List vs tuple vs set vs dict",
+              "question": "What is the difference between a list, tuple, set, and dictionary in Python?"
+            },
+            {
+              "id": "py024",
+              "topic": "What is mutable and immutable data",
+              "question": "What is mutable and immutable data?"
+            }
+          ],
+          "source": {
+            "name": "Python Documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py018",
+          "source_id": "py018",
+          "matches": [
+            {
+              "id": "py018",
+              "question": "What is a tuple in Python?",
+              "topic": "Python tuples",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.5184,
+              "raw_tfidf": 0.3588,
+              "bm25_score": 7.9615,
+              "bm25_norm": 0.5702,
+              "phrase_overlap": 1.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py018",
+                "question": "What is a tuple in Python?",
+                "topic": "Python tuples",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py508",
+              "question": "What is the difference between a list, tuple, set, and dictionary in Python?",
+              "topic": "List vs tuple vs set vs dict",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.4791,
+              "raw_tfidf": 0.2776,
+              "bm25_score": 8.5702,
+              "bm25_norm": 0.5882,
+              "phrase_overlap": 1.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py508",
+                "question": "What is the difference between a list, tuple, set, and dictionary in Python?",
+                "topic": "List vs tuple vs set vs dict",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py003",
+              "question": "What are Python data types?",
+              "topic": "Built-in data types",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.1796,
+              "raw_tfidf": 0.109,
+              "bm25_score": 3.9792,
+              "bm25_norm": 0.3988,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py003",
+                "question": "What are Python data types?",
+                "topic": "Built-in data types",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [
+            "Python tuples",
+            "Tuples"
+          ],
+          "follow_up_suggestions": [
+            "Common mistakes?",
+            "What about Python lists?",
+            "Explain it simpler"
+          ],
+          "latency_ms": 5.203
+        },
+        "timestamp": "2026-12-21T16:50:32.467742+00:00"
+      },
+      {
+        "role": "user",
+        "content": "def add(x, items=[]):     items.append(x)",
+        "timestamp": "2026-12-21T16:50:41.150219+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.2528,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "debugging",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "code_analysis": {
+            "valid_syntax": true,
+            "error": null,
+            "findings": [
+              {
+                "severity": "warning",
+                "rule": "mutable-default-arg",
+                "line": 1,
+                "message": "Function 'add' uses a mutable default argument. Defaults are evaluated once and shared across calls—use None and initialize inside the body.",
+                "related_id": "py458"
+              }
+            ],
+            "summary": {
+              "functions": [
+                "add"
+              ],
+              "classes": [],
+              "imports": [],
+              "line_count": 1
+            },
+            "note": "Static AST analysis only — user code is never executed inside the API process."
+          },
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py458",
+              "question": "Why are mutable default arguments dangerous?",
+              "topic": "Mutable default arguments",
+              "category": "Functions",
+              "difficulty": "Intermediate",
+              "score": 0.2528,
+              "raw_tfidf": 0.1455,
+              "bm25_score": 6.1756,
+              "bm25_norm": 0.5072,
+              "phrase_overlap": 0.1375,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py458",
+                "question": "Why are mutable default arguments dangerous?",
+                "topic": "Mutable default arguments",
+                "category": "Functions",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py025",
+              "question": "How do I define a function?",
+              "topic": "How do I define a function",
+              "category": "Functions",
+              "difficulty": "Beginner",
+              "score": 0.2278,
+              "raw_tfidf": 0.0848,
+              "bm25_score": 6.9035,
+              "bm25_norm": 0.535,
+              "phrase_overlap": 0.1375,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py025",
+                "question": "How do I define a function?",
+                "topic": "How do I define a function",
+                "category": "Functions",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py491",
+              "question": "What is a coroutine?",
+              "topic": "Coroutines (async/await)",
+              "category": "Concurrency & Async",
+              "difficulty": "Intermediate",
+              "score": 0.1632,
+              "raw_tfidf": 0.0405,
+              "bm25_score": 5.3193,
+              "bm25_norm": 0.4699,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py491",
+                "question": "What is a coroutine?",
+                "topic": "Coroutines (async/await)",
+                "category": "Concurrency & Async",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 4.631
+        },
+        "timestamp": "2026-12-21T16:50:41.150219+00:00"
+      },
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-21T16:50:58.711079+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "This looks like a non-Python question outside my knowledge base. I'm a focused Python learning assistant—try asking about Python syntax, data structures, standard library modules, debugging, or algorithms.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "out_of_domain",
+          "answer": "This looks like a non-Python question outside my knowledge base. I'm a focused Python learning assistant—try asking about Python syntax, data structures, standard library modules, debugging, or algorithms.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.1049,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "definition",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py111",
+              "question": "What is the difference between composition and inheritance?",
+              "topic": "What is the difference between composition and inheritance",
+              "category": "Object-Oriented Programming",
+              "difficulty": "Intermediate",
+              "score": 0.1049,
+              "raw_tfidf": 0.1907,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py111",
+                "question": "What is the difference between composition and inheritance?",
+                "topic": "What is the difference between composition and inheritance",
+                "category": "Object-Oriented Programming",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py095",
+              "question": "What is the difference between / and // in Python?",
+              "topic": "What is the difference between / and // in Python",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.0995,
+              "raw_tfidf": 0.1809,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py095",
+                "question": "What is the difference between / and // in Python?",
+                "topic": "What is the difference between / and // in Python",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py026",
+              "question": "What is the difference between parameters and arguments?",
+              "topic": "What is the difference between parameters and arguments",
+              "category": "Functions",
+              "difficulty": "Beginner",
+              "score": 0.0991,
+              "raw_tfidf": 0.1802,
+              "bm25_score": 0.0,
+              "bm25_norm": 0.0,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py026",
+                "question": "What is the difference between parameters and arguments?",
+                "topic": "What is the difference between parameters and arguments",
+                "category": "Functions",
+                "difficulty": "Beginner"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 4.452
+        },
+        "timestamp": "2026-12-21T16:50:58.711079+00:00"
+      },
+      {
+        "role": "user",
+        "content": "def add(x, items=[]): items.append(x)",
+        "timestamp": "2026-12-21T16:51:22.612977+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": false,
+          "rejection_reason": "below_threshold",
+          "answer": "I couldn't find a sufficiently strong match in my Python knowledge base. Try rephrasing with more Python context or explore one of the closely related topics below.",
+          "short_answer": null,
+          "beginner_explanation": null,
+          "explanation": null,
+          "score": 0.2528,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "advanced",
+          "intent": "debugging",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "code_analysis": {
+            "valid_syntax": true,
+            "error": null,
+            "findings": [
+              {
+                "severity": "warning",
+                "rule": "mutable-default-arg",
+                "line": 1,
+                "message": "Function 'add' uses a mutable default argument. Defaults are evaluated once and shared across calls—use None and initialize inside the body.",
+                "related_id": "py458"
+              }
+            ],
+            "summary": {
+              "functions": [
+                "add"
+              ],
+              "classes": [],
+              "imports": [],
+              "line_count": 1
+            },
+            "note": "Static AST analysis only — user code is never executed inside the API process."
+          },
+          "matched_question": null,
+          "topic": null,
+          "source": null,
+          "source_id": null,
+          "record_id": null,
+          "matches": [
+            {
+              "id": "py458",
+              "question": "Why are mutable default arguments dangerous?",
+              "topic": "Mutable default arguments",
+              "category": "Functions",
+              "difficulty": "Intermediate",
+              "score": 0.2528,
+              "raw_tfidf": 0.1455,
+              "bm25_score": 6.1756,
+              "bm25_norm": 0.5072,
+              "phrase_overlap": 0.1375,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py458",
+                "question": "Why are mutable default arguments dangerous?",
+                "topic": "Mutable default arguments",
+                "category": "Functions",
+                "difficulty": "Intermediate"
+              }
+            },
+            {
+              "id": "py025",
+              "question": "How do I define a function?",
+              "topic": "How do I define a function",
+              "category": "Functions",
+              "difficulty": "Beginner",
+              "score": 0.2278,
+              "raw_tfidf": 0.0848,
+              "bm25_score": 6.9035,
+              "bm25_norm": 0.535,
+              "phrase_overlap": 0.1375,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py025",
+                "question": "How do I define a function?",
+                "topic": "How do I define a function",
+                "category": "Functions",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py491",
+              "question": "What is a coroutine?",
+              "topic": "Coroutines (async/await)",
+              "category": "Concurrency & Async",
+              "difficulty": "Intermediate",
+              "score": 0.1632,
+              "raw_tfidf": 0.0405,
+              "bm25_score": 5.3193,
+              "bm25_norm": 0.4699,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py491",
+                "question": "What is a coroutine?",
+                "topic": "Coroutines (async/await)",
+                "category": "Concurrency & Async",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [],
+          "related_entries": [],
+          "prerequisites": [],
+          "common_mistakes": [],
+          "comparison_table": null,
+          "time_complexity": null,
+          "follow_up_suggestions": [
+            "Explain list vs tuple vs set vs dict",
+            "How do Python decorators work?",
+            "Why are mutable default arguments dangerous?"
+          ],
+          "latency_ms": 4.956
+        },
+        "timestamp": "2026-12-21T16:51:22.612977+00:00"
+      },
+      {
+        "role": "user",
+        "content": "List vs tuple vs set vs dict",
+        "timestamp": "2026-12-21T16:51:49.171331+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Lists are ordered and mutable; tuples are ordered and immutable; sets are unordered unique collections; dictionaries map unique hashable keys to values.\n\nChoose a list when order and mutability matter, a tuple for fixed records or hashable sequences, a set for fast membership tests and deduplication, and a dict for key-value lookups.",
+        "response": {
+          "conversation_id": "0848b06f-1ec0-4d9c-860b-e70ba885b6fe",
+          "accepted": true,
+          "rejection_reason": null,
+          "answer": "Lists are ordered and mutable; tuples are ordered and immutable; sets are unordered unique collections; dictionaries map unique hashable keys to values.\n\nChoose a list when order and mutability matter, a tuple for fixed records or hashable sequences, a set for fast membership tests and deduplication, and a dict for key-value lookups.",
+          "short_answer": "Lists are ordered and mutable; tuples are ordered and immutable; sets are unordered unique collections; dictionaries map unique hashable keys to values.",
+          "beginner_explanation": "List = editable ordered list; Tuple = locked ordered list; Set = bag of unique items; Dict = labeled lookup table.",
+          "explanation": "Choose a list when order and mutability matter, a tuple for fixed records or hashable sequences, a set for fast membership tests and deduplication, and a dict for key-value lookups.",
+          "score": 0.727,
+          "raw_tfidf": 0.5488,
+          "bm25_score": 43.7585,
+          "phrase_overlap": 1.0,
+          "threshold": 0.33,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "comparison",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "matched_question": "What is the difference between a list, tuple, set, and dictionary in Python?",
+          "topic": "List vs tuple vs set vs dict",
+          "category": "Data Structures",
+          "subcategory": "Comparisons",
+          "difficulty": "Beginner",
+          "python_version": "Python 3.12+",
+          "code_example": "lst = [1, 2, 2]\ntup = (1, 2)\nst = {1, 2, 2}\ndct = {'a': 1}\nprint(len(lst), len(tup), len(st), dct['a'])",
+          "expected_output": "3 2 2 1",
+          "code_explanation": "",
+          "code_validation": "executed_verified",
+          "quality_status": "verified",
+          "comparison_table": {
+            "headers": [
+              "Type",
+              "Syntax",
+              "Ordered",
+              "Mutable",
+              "Duplicates",
+              "Typical lookup"
+            ],
+            "rows": [
+              [
+                "list",
+                "[1, 2]",
+                "Yes",
+                "Yes",
+                "Yes",
+                "O(n) value / O(1) index"
+              ],
+              [
+                "tuple",
+                "(1, 2)",
+                "Yes",
+                "No",
+                "Yes",
+                "O(n) value / O(1) index"
+              ],
+              [
+                "set",
+                "{1, 2}",
+                "No",
+                "Yes",
+                "No",
+                "O(1) average"
+              ],
+              [
+                "dict",
+                "{'a': 1}",
+                "Yes (3.7+)",
+                "Yes",
+                "Unique keys",
+                "O(1) average by key"
+              ]
+            ]
+          },
+          "time_complexity": null,
+          "common_mistakes": [
+            "Using a list for repeated `x in items` checks when a set is O(1).",
+            "Writing `{}` expecting an empty set—`{}` creates an empty dict; use `set()`."
+          ],
+          "prerequisites": [
+            {
+              "id": "py015",
+              "topic": "Python lists",
+              "question": "What is a Python list?"
+            },
+            {
+              "id": "py018",
+              "topic": "Python tuples",
+              "question": "What is a tuple in Python?"
+            },
+            {
+              "id": "py019",
+              "topic": "What is a set",
+              "question": "What is a set?"
+            },
+            {
+              "id": "py021",
+              "topic": "Python dictionaries",
+              "question": "What is a Python dictionary?"
+            }
+          ],
+          "related_entries": [
+            {
+              "id": "py015",
+              "topic": "Python lists",
+              "question": "What is a Python list?"
+            },
+            {
+              "id": "py018",
+              "topic": "Python tuples",
+              "question": "What is a tuple in Python?"
+            },
+            {
+              "id": "py019",
+              "topic": "What is a set",
+              "question": "What is a set?"
+            },
+            {
+              "id": "py021",
+              "topic": "Python dictionaries",
+              "question": "What is a Python dictionary?"
+            }
+          ],
+          "source": {
+            "name": "Python Documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py508",
+          "source_id": "py508",
+          "matches": [
+            {
+              "id": "py508",
+              "question": "What is the difference between a list, tuple, set, and dictionary in Python?",
+              "topic": "List vs tuple vs set vs dict",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.727,
+              "raw_tfidf": 0.5488,
+              "bm25_score": 43.7585,
+              "bm25_norm": 0.8794,
+              "phrase_overlap": 1.0,
+              "intent_bonus": 0.04,
+              "record": {
+                "id": "py508",
+                "question": "What is the difference between a list, tuple, set, and dictionary in Python?",
+                "topic": "List vs tuple vs set vs dict",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py003",
+              "question": "What are Python data types?",
+              "topic": "Built-in data types",
+              "category": "Python Fundamentals",
+              "difficulty": "Beginner",
+              "score": 0.3343,
+              "raw_tfidf": 0.1616,
+              "bm25_score": 14.5479,
+              "bm25_norm": 0.708,
+              "phrase_overlap": 0.22,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py003",
+                "question": "What are Python data types?",
+                "topic": "Built-in data types",
+                "category": "Python Fundamentals",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py540",
+              "question": "When should I use threading, multiprocessing, or asyncio in Python?",
+              "topic": "Threading vs multiprocessing vs asyncio",
+              "category": "Concurrency & Async",
+              "difficulty": "Advanced",
+              "score": 0.3166,
+              "raw_tfidf": 0.0787,
+              "bm25_score": 19.1164,
+              "bm25_norm": 0.7611,
+              "phrase_overlap": 0.11,
+              "intent_bonus": 0.04,
+              "record": {
+                "id": "py540",
+                "question": "When should I use threading, multiprocessing, or asyncio in Python?",
+                "topic": "Threading vs multiprocessing vs asyncio",
+                "category": "Concurrency & Async",
+                "difficulty": "Advanced"
+              }
+            }
+          ],
+          "related_topics": [
+            "List vs tuple vs set vs dict",
+            "Comparisons"
+          ],
+          "follow_up_suggestions": [
+            "Common mistakes?",
+            "What about Python lists?",
+            "Explain it simpler"
+          ],
+          "latency_ms": 4.944
+        },
+        "timestamp": "2026-12-21T16:51:49.171331+00:00"
+      }
+    ]
+  },
+  {
+    "id": "0b42d223-b4f5-4654-a52f-ee2eca42d049",
+    "title": "Why is this buggy?\ndef add(x, items=[]):\n    items.append(x)\n   ",
+    "created_at": "2026-12-21T14:59:08.214718+00:00",
+    "updated_at": "2026-12-21T14:59:08.214718+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why is this buggy?\ndef add(x, items=[]):\n    items.append(x)\n    return items",
+        "timestamp": "2026-12-21T14:59:08.214718+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Use append() to add one item at the end or insert() at an index. extend() adds all items from an iterable.",
+        "response": {
+          "conversation_id": "0b42d223-b4f5-4654-a52f-ee2eca42d049",
+          "accepted": true,
+          "rejection_reason": null,
+          "answer": "Use append() to add one item at the end or insert() at an index. extend() adds all items from an iterable.",
+          "short_answer": "Use append() to add one item at the end or insert() at an index. extend() adds all items from an iterable.",
+          "beginner_explanation": "Use append() to add one item at the end or insert() at an index. extend() adds all items from an iterable.",
+          "explanation": "Use append() to add one item at the end or insert() at an index. extend() adds all items from an iterable.",
+          "score": 0.3092,
+          "raw_tfidf": 0.2601,
+          "bm25_score": 7.4437,
+          "phrase_overlap": 0.0,
+          "threshold": 0.22,
+          "score_semantics": "ranking_score in [0, 1] (not a calibrated probability)",
+          "level": "intermediate",
+          "intent": "debugging",
+          "errors_mentioned": [],
+          "context_used": false,
+          "resolved_from": [],
+          "effective_query": null,
+          "code_analysis": {
+            "valid_syntax": false,
+            "error": "SyntaxError: invalid syntax (line 1, col 13)",
+            "findings": [
+              {
+                "severity": "error",
+                "rule": "syntax-error",
+                "line": 1,
+                "message": "Syntax error: invalid syntax. Check colons, brackets, quotes, and indentation.",
+                "related_id": "py529"
+              }
+            ],
+            "summary": {
+              "functions": [],
+              "classes": [],
+              "imports": []
+            },
+            "note": "Static AST analysis only — user code is never executed inside the API process."
+          },
+          "matched_question": "How do I add items to a list?",
+          "topic": "How do I add items to a list",
+          "category": "Data Structures",
+          "subcategory": "Lists",
+          "difficulty": "Beginner",
+          "python_version": "Python 3.12+",
+          "code_example": "values = [1, 2]\nvalues.append(3)\nvalues.extend([4, 5])",
+          "expected_output": "",
+          "code_explanation": "",
+          "code_validation": "executed_verified",
+          "quality_status": "verified",
+          "comparison_table": null,
+          "time_complexity": null,
+          "common_mistakes": [],
+          "prerequisites": [],
+          "related_entries": [],
+          "source": {
+            "name": "Python Documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py016",
+          "source_id": "py016",
+          "matches": [
+            {
+              "id": "py016",
+              "question": "How do I add items to a list?",
+              "topic": "How do I add items to a list",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.3092,
+              "raw_tfidf": 0.2601,
+              "bm25_score": 7.4437,
+              "bm25_norm": 0.5537,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py016",
+                "question": "How do I add items to a list?",
+                "topic": "How do I add items to a list",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py017",
+              "question": "How do I remove items from a list?",
+              "topic": "How do I remove items from a list",
+              "category": "Data Structures",
+              "difficulty": "Beginner",
+              "score": 0.2902,
+              "raw_tfidf": 0.177,
+              "bm25_score": 10.7949,
+              "bm25_norm": 0.6427,
+              "phrase_overlap": 0.0,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py017",
+                "question": "How do I remove items from a list?",
+                "topic": "How do I remove items from a list",
+                "category": "Data Structures",
+                "difficulty": "Beginner"
+              }
+            },
+            {
+              "id": "py458",
+              "question": "Why are mutable default arguments dangerous?",
+              "topic": "Mutable default arguments",
+              "category": "Functions",
+              "difficulty": "Intermediate",
+              "score": 0.2483,
+              "raw_tfidf": 0.1534,
+              "bm25_score": 6.1756,
+              "bm25_norm": 0.5072,
+              "phrase_overlap": 0.0786,
+              "intent_bonus": 0.0,
+              "record": {
+                "id": "py458",
+                "question": "Why are mutable default arguments dangerous?",
+                "topic": "Mutable default arguments",
+                "category": "Functions",
+                "difficulty": "Intermediate"
+              }
+            }
+          ],
+          "related_topics": [
+            "How do I add items to a list",
+            "Lists"
+          ],
+          "follow_up_suggestions": [
+            "Explain it simpler"
+          ],
+          "latency_ms": 13.739
+        },
+        "timestamp": "2026-12-21T14:59:08.214718+00:00"
+      }
+    ]
+  },
+  {
+    "id": "773d4be6-d7ca-4b66-8a45-4299571f9070",
+    "title": "What is the capital of France?",
+    "created_at": "2026-12-21T14:50:54.197580+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-21T14:50:54.197595+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "773d4be6-d7ca-4b66-8a45-4299571f9070",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.2816483622257902,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2816483622257902
+            },
+            {
+              "record": {
+                "id": "py111",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between composition and inheritance?",
+                "answer": "Inheritance expresses is-a and shares implementation through type hierarchy. Composition expresses has-a and delegates to contained objects.",
+                "keywords": [
+                  "composition",
+                  "inheritance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between composition and inheritance?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Team:\n    def __init__(self): self.members = []",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.2672434442889851
+            },
+            {
+              "record": {
+                "id": "py048",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between class and instance attributes?",
+                "answer": "A class attribute belongs to the class and is shared by default; an instance attribute belongs to one object.",
+                "keywords": [
+                  "attributes",
+                  "class",
+                  "instance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between class and instance attributes?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Item:\n    count = 0\n    def __init__(self):\n        self.name = 'item'",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.23982076479936595
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 4.337
+        },
+        "timestamp": "2026-12-21T14:50:54.197597+00:00"
+      }
+    ],
+    "updated_at": "2026-12-21T14:50:54.197592+00:00"
+  },
+  {
+    "id": "1e21223a-8206-42e3-9c18-9e1390d91e27",
+    "title": "What is a Python list?",
+    "created_at": "2026-12-21T14:50:54.187267+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-21T14:50:54.187277+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "1e21223a-8206-42e3-9c18-9e1390d91e27",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.8231654519511696,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.8231654519511696
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.35355871974047776
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.3371625029374245
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 5.232
+        },
+        "timestamp": "2026-12-21T14:50:54.187279+00:00"
+      }
+    ],
+    "updated_at": "2026-12-21T14:50:54.187275+00:00"
+  },
+  {
+    "id": "769d08c1-7996-45fd-82b6-53edbc24deae",
+    "title": "what is python",
+    "created_at": "2026-12-17T06:25:31.549117+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what is python",
+        "timestamp": "2026-12-17T06:25:31.549148+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+        "response": {
+          "conversation_id": "769d08c1-7996-45fd-82b6-53edbc24deae",
+          "accepted": true,
+          "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+          "short_answer": null,
+          "score": 0.623205983050862,
+          "matched_question": "What is Python?",
+          "category": "Fundamentals",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "print(\"Hello, Python\")",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py001",
+          "source_id": "py001",
+          "source_entry": {
+            "id": "py001",
+            "category": "Fundamentals",
+            "question": "What is Python?",
+            "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+            "keywords": [
+              "python",
+              "language",
+              "interpreted"
+            ],
+            "related_questions": [
+              "Explain what is python?",
+              "What should I know about what is python?"
+            ],
+            "code_example": "print(\"Hello, Python\")",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.623205983050862
+            },
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.4379788986947933
+            },
+            {
+              "record": {
+                "id": "py065",
+                "category": "Advanced",
+                "question": "What is a Python package?",
+                "answer": "A package is a directory of modules, commonly with __init__.py, organized under an importable name.",
+                "keywords": [
+                  "package",
+                  "module"
+                ],
+                "related_questions": [
+                  "Explain what is a python package?",
+                  "What should I know about what is a python package?"
+                ],
+                "code_example": "from mypackage import feature",
+                "difficulty": "Beginner"
+              },
+              "score": 0.3976314047515839
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Fundamentals?",
+            "When should I use Fundamentals?",
+            "Show an example of Fundamentals"
+          ],
+          "latency_ms": 13.127
+        },
+        "timestamp": "2026-12-17T06:25:31.549154+00:00"
+      },
+      {
+        "role": "user",
+        "content": "list",
+        "timestamp": "2026-12-17T06:25:43.287327+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "769d08c1-7996-45fd-82b6-53edbc24deae",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.5653609215694183,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.5653609215694183
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.5123746533330041
+            },
+            {
+              "record": {
+                "id": "py103",
+                "category": "Lists",
+                "question": "How do I copy a list?",
+                "answer": "Slicing, list(), and copy() create shallow copies. They do not recursively copy nested objects.",
+                "keywords": [
+                  "list",
+                  "copy"
+                ],
+                "related_questions": [
+                  "Explain how do i copy a list?",
+                  "What should I know about how do i copy a?"
+                ],
+                "code_example": "original = [1, 2]\ncopied = original.copy()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.5021167102758961
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 8.794
+        },
+        "timestamp": "2026-12-17T06:25:43.287334+00:00"
+      },
+      {
+        "role": "user",
+        "content": "dict",
+        "timestamp": "2026-12-17T06:25:49.042318+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+        "response": {
+          "conversation_id": "769d08c1-7996-45fd-82b6-53edbc24deae",
+          "accepted": true,
+          "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+          "short_answer": null,
+          "score": 0.4138574586298299,
+          "matched_question": "What is a Python dictionary?",
+          "category": "Dictionaries",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "student = {'name': 'Asha', 'age': 20}",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py021",
+          "source_id": "py021",
+          "source_entry": {
+            "id": "py021",
+            "category": "Dictionaries",
+            "question": "What is a Python dictionary?",
+            "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+            "keywords": [
+              "dict",
+              "key",
+              "value"
+            ],
+            "related_questions": [
+              "Explain what is a python dictionary?",
+              "What should I know about what is a python dictionary?"
+            ],
+            "code_example": "student = {'name': 'Asha', 'age': 20}",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py021",
+                "category": "Dictionaries",
+                "question": "What is a Python dictionary?",
+                "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+                "keywords": [
+                  "dict",
+                  "key",
+                  "value"
+                ],
+                "related_questions": [
+                  "Explain what is a python dictionary?",
+                  "What should I know about what is a python dictionary?"
+                ],
+                "code_example": "student = {'name': 'Asha', 'age': 20}",
+                "difficulty": "Beginner"
+              },
+              "score": 0.4138574586298299
+            },
+            {
+              "record": {
+                "id": "py453",
+                "category": "Python Data Structures",
+                "subcategory": "Dictionaries",
+                "topic": "Dictionary design",
+                "question": "How do Python dictionaries find values?",
+                "alternative_phrasings": [
+                  "Explain dictionary design in Python",
+                  "How does dictionary design work?"
+                ],
+                "short_answer": "Dictionaries map hashable keys to values using hash tables.",
+                "answer": "Dictionaries map hashable keys to values using hash tables.\n\nA key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "detailed_answer": "Dictionaries map hashable keys to values using hash tables.\n\nA key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "explanation": "A key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "code_example": "scores={'Ada': 10}\nprint(scores['Ada'])",
+                "expected_output": "10",
+                "keywords": [
+                  "dictionary design",
+                  "dictionaries"
+                ],
+                "related_questions": [
+                  "Explain dictionary design in Python",
+                  "How does dictionary design work?"
+                ],
+                "related_topics": [
+                  "Dictionary design",
+                  "Dictionaries"
+                ],
+                "difficulty": "Intermediate",
+                "source": {
+                  "name": "Python documentation",
+                  "url": "https://docs.python.org/3/",
+                  "version": "Python 3.12+"
+                }
+              },
+              "score": 0.22711778908274272
+            },
+            {
+              "record": {
+                "id": "py106",
+                "category": "Dictionaries",
+                "question": "How do I merge dictionaries?",
+                "answer": "Use update() to merge in place or the | operator to build a new mapping in Python 3.9+.",
+                "keywords": [
+                  "dictionary",
+                  "merge"
+                ],
+                "related_questions": [
+                  "Explain how do i merge dictionaries?",
+                  "What should I know about how do i merge dictionaries?"
+                ],
+                "code_example": "merged = {'a': 1} | {'b': 2}",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.20855239803258774
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Dictionaries?",
+            "When should I use Dictionaries?",
+            "Show an example of Dictionaries"
+          ],
+          "latency_ms": 9.757
+        },
+        "timestamp": "2026-12-17T06:25:49.042324+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T06:25:49.042295+00:00"
+  },
+  {
+    "id": "12d0b074-74cd-4668-b63f-18203972e317",
+    "title": "classes",
+    "created_at": "2026-12-14T13:07:18.324863+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "classes",
+        "timestamp": "2026-12-14T13:07:18.324887+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+        "response": {
+          "conversation_id": "12d0b074-74cd-4668-b63f-18203972e317",
+          "accepted": true,
+          "answer": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+          "short_answer": "Use dataclass for classes whose primary purpose is storing structured fields.",
+          "score": 0.47224134542778734,
+          "matched_question": "When should I use dataclass?",
+          "category": "Object-Oriented Programming",
+          "subcategory": "Dataclasses",
+          "difficulty": "Intermediate",
+          "code_example": "from dataclasses import dataclass\n@dataclass\nclass Point:\n    x: int\n    y: int\nprint(Point(1,2))",
+          "expected_output": "Point(x=1, y=2)",
+          "source": {
+            "name": "Python documentation",
+            "url": "https://docs.python.org/3/",
+            "version": "Python 3.12+"
+          },
+          "record_id": "py465",
+          "source_id": "py465",
+          "source_entry": {
+            "id": "py465",
+            "category": "Object-Oriented Programming",
+            "subcategory": "Dataclasses",
+            "topic": "Dataclasses",
+            "question": "When should I use dataclass?",
+            "alternative_phrasings": [
+              "Explain dataclasses in Python",
+              "How does dataclasses work?"
+            ],
+            "short_answer": "Use dataclass for classes whose primary purpose is storing structured fields.",
+            "answer": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+            "detailed_answer": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+            "explanation": "It generates an initializer and, optionally, repr, equality, ordering, and more.",
+            "code_example": "from dataclasses import dataclass\n@dataclass\nclass Point:\n    x: int\n    y: int\nprint(Point(1,2))",
+            "expected_output": "Point(x=1, y=2)",
+            "keywords": [
+              "dataclasses",
+              "dataclasses"
+            ],
+            "related_questions": [
+              "Explain dataclasses in Python",
+              "How does dataclasses work?"
+            ],
+            "related_topics": [
+              "Dataclasses",
+              "Dataclasses"
+            ],
+            "difficulty": "Intermediate",
+            "source": {
+              "name": "Python documentation",
+              "url": "https://docs.python.org/3/",
+              "version": "Python 3.12+"
+            }
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py465",
+                "category": "Object-Oriented Programming",
+                "subcategory": "Dataclasses",
+                "topic": "Dataclasses",
+                "question": "When should I use dataclass?",
+                "alternative_phrasings": [
+                  "Explain dataclasses in Python",
+                  "How does dataclasses work?"
+                ],
+                "short_answer": "Use dataclass for classes whose primary purpose is storing structured fields.",
+                "answer": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+                "detailed_answer": "Use dataclass for classes whose primary purpose is storing structured fields.\n\nIt generates an initializer and, optionally, repr, equality, ordering, and more.",
+                "explanation": "It generates an initializer and, optionally, repr, equality, ordering, and more.",
+                "code_example": "from dataclasses import dataclass\n@dataclass\nclass Point:\n    x: int\n    y: int\nprint(Point(1,2))",
+                "expected_output": "Point(x=1, y=2)",
+                "keywords": [
+                  "dataclasses",
+                  "dataclasses"
+                ],
+                "related_questions": [
+                  "Explain dataclasses in Python",
+                  "How does dataclasses work?"
+                ],
+                "related_topics": [
+                  "Dataclasses",
+                  "Dataclasses"
+                ],
+                "difficulty": "Intermediate",
+                "source": {
+                  "name": "Python documentation",
+                  "url": "https://docs.python.org/3/",
+                  "version": "Python 3.12+"
+                }
+              },
+              "score": 0.47224134542778734
+            },
+            {
+              "record": {
+                "id": "py037",
+                "category": "Object-Oriented Programming",
+                "question": "What is a class in Python?",
+                "answer": "A class is a blueprint for objects. It defines attributes and methods that its instances share.",
+                "keywords": [
+                  "class",
+                  "object"
+                ],
+                "related_questions": [
+                  "Explain what is a class in python?",
+                  "What should I know about what is a class in?"
+                ],
+                "code_example": "class Student:\n    pass",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2229085209918374
+            },
+            {
+              "record": {
+                "id": "py045",
+                "category": "Object-Oriented Programming",
+                "question": "What is a class method?",
+                "answer": "A class method receives cls instead of an instance and is defined with @classmethod.",
+                "keywords": [
+                  "class method",
+                  "classmethod"
+                ],
+                "related_questions": [
+                  "Explain what is a class method?",
+                  "What should I know about what is a class method?"
+                ],
+                "code_example": "class Demo:\n    @classmethod\n    def info(cls):\n        return cls.__name__",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.15873378839446844
+            }
+          ],
+          "related_topics": [
+            "Dataclasses",
+            "Dataclasses"
+          ],
+          "follow_up_suggestions": [
+            "What are common mistakes with Dataclasses?",
+            "When should I use Dataclasses?",
+            "Show an example of Dataclasses"
+          ],
+          "latency_ms": 7.779
+        },
+        "timestamp": "2026-12-14T13:07:18.324891+00:00"
+      }
+    ],
+    "updated_at": "2026-12-14T13:07:18.324883+00:00"
+  },
+  {
+    "id": "5c35a225-904b-4f35-b655-150afb847c7c",
+    "title": "hey",
+    "created_at": "2026-12-14T13:05:28.462029+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hey",
+        "timestamp": "2026-12-14T13:05:28.462042+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.0432234302517486,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py021",
+                "category": "Dictionaries",
+                "question": "What is a Python dictionary?",
+                "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+                "keywords": [
+                  "dict",
+                  "key",
+                  "value"
+                ],
+                "related_questions": [
+                  "Explain what is a python dictionary?",
+                  "What should I know about what is a python dictionary?"
+                ],
+                "code_example": "student = {'name': 'Asha', 'age': 20}",
+                "difficulty": "Beginner"
+              },
+              "score": 0.0432234302517486
+            },
+            {
+              "record": {
+                "id": "py022",
+                "category": "Dictionaries",
+                "question": "How do I access dictionary values safely?",
+                "answer": "Use brackets for required keys and get() when a missing key should return a default.",
+                "keywords": [
+                  "dictionary",
+                  "get",
+                  "key"
+                ],
+                "related_questions": [
+                  "Explain how do i access dictionary values safely?",
+                  "What should I know about how do i access dictionary?"
+                ],
+                "code_example": "data = {'id': 1}\nprint(data.get('name', 'Unknown'))",
+                "difficulty": "Beginner"
+              },
+              "score": 0.028997289251531937
+            },
+            {
+              "record": {
+                "id": "py479",
+                "category": "Exceptions",
+                "subcategory": "Debugging",
+                "topic": "Tracebacks",
+                "question": "How do tracebacks help debugging?",
+                "alternative_phrasings": [
+                  "Explain tracebacks in Python",
+                  "How does tracebacks work?"
+                ],
+                "short_answer": "Tracebacks show exception propagation through frames and the source location where it surfaced.",
+                "answer": "Tracebacks show exception propagation through frames and the source location where it surfaced.\n\nRead the first relevant application frame and the final exception line, not only the topmost line.",
+                "detailed_answer": "Tracebacks show exception propagation through frames and the source location where it surfaced.\n\nRead the first relevant application frame and the final exception line, not only the topmost line.",
+                "explanation": "Read the first relevant application frame and the final exception line, not only the topmost line.",
+                "code_example": "1/0",
+                "expected_output": "ZeroDivisionError: division by zero",
+                "keywords": [
+                  "tracebacks",
+                  "debugging"
+                ],
+                "related_questions": [
+                  "Explain tracebacks in Python",
+                  "How does tracebacks work?"
+                ],
+                "related_topics": [
+                  "Tracebacks",
+                  "Debugging"
+                ],
+                "difficulty": "Beginner",
+                "source": {
+                  "name": "Python documentation",
+                  "url": "https://docs.python.org/3/",
+                  "version": "Python 3.12+"
+                }
+              },
+              "score": 0.02681487733531843
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 9.054
+        },
+        "timestamp": "2026-12-14T13:05:28.462044+00:00"
+      },
+      {
+        "role": "user",
+        "content": "what is python",
+        "timestamp": "2026-12-14T13:05:38.634759+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+          "short_answer": null,
+          "score": 0.623205983050862,
+          "matched_question": "What is Python?",
+          "category": "Fundamentals",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "print(\"Hello, Python\")",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py001",
+          "source_id": "py001",
+          "source_entry": {
+            "id": "py001",
+            "category": "Fundamentals",
+            "question": "What is Python?",
+            "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+            "keywords": [
+              "python",
+              "language",
+              "interpreted"
+            ],
+            "related_questions": [
+              "Explain what is python?",
+              "What should I know about what is python?"
+            ],
+            "code_example": "print(\"Hello, Python\")",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.623205983050862
+            },
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.4379788986947933
+            },
+            {
+              "record": {
+                "id": "py065",
+                "category": "Advanced",
+                "question": "What is a Python package?",
+                "answer": "A package is a directory of modules, commonly with __init__.py, organized under an importable name.",
+                "keywords": [
+                  "package",
+                  "module"
+                ],
+                "related_questions": [
+                  "Explain what is a python package?",
+                  "What should I know about what is a python package?"
+                ],
+                "code_example": "from mypackage import feature",
+                "difficulty": "Beginner"
+              },
+              "score": 0.3976314047515839
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Fundamentals?",
+            "When should I use Fundamentals?",
+            "Show an example of Fundamentals"
+          ],
+          "latency_ms": 6.613
+        },
+        "timestamp": "2026-12-14T13:05:38.634762+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Difference between list and tuple",
+        "timestamp": "2026-12-14T13:06:01.693734+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+          "short_answer": null,
+          "score": 0.4759945062160028,
+          "matched_question": "What is the difference between / and // in Python?",
+          "category": "Fundamentals",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "print(7 / 2)\nprint(7 // 2)",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py095",
+          "source_id": "py095",
+          "source_entry": {
+            "id": "py095",
+            "category": "Fundamentals",
+            "question": "What is the difference between / and // in Python?",
+            "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+            "keywords": [
+              "division",
+              "operators"
+            ],
+            "related_questions": [
+              "Explain what is the difference between / and // in python?",
+              "What should I know about what is the difference between?"
+            ],
+            "code_example": "print(7 / 2)\nprint(7 // 2)",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.4759945062160028
+            },
+            {
+              "record": {
+                "id": "py008",
+                "category": "Fundamentals",
+                "question": "What is the difference between for and while loops?",
+                "answer": "Use for to iterate over a known iterable; use while when execution depends on a condition.",
+                "keywords": [
+                  "loops",
+                  "for",
+                  "while"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between for and while loops?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "for i in range(5):\n    print(i)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.39328967947883564
+            },
+            {
+              "record": {
+                "id": "py026",
+                "category": "Functions",
+                "question": "What is the difference between parameters and arguments?",
+                "answer": "Parameters are names declared by a function; arguments are values supplied in a call.",
+                "keywords": [
+                  "parameters",
+                  "arguments"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between parameters and arguments?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+                "difficulty": "Beginner"
+              },
+              "score": 0.3899787571440173
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Fundamentals?",
+            "When should I use Fundamentals?",
+            "Show an example of Fundamentals"
+          ],
+          "latency_ms": 6.906
+        },
+        "timestamp": "2026-12-14T13:06:01.693737+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Difference between list and tuple",
+        "timestamp": "2026-12-14T13:06:24.784932+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+          "short_answer": null,
+          "score": 0.4759945062160028,
+          "matched_question": "What is the difference between / and // in Python?",
+          "category": "Fundamentals",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "print(7 / 2)\nprint(7 // 2)",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py095",
+          "source_id": "py095",
+          "source_entry": {
+            "id": "py095",
+            "category": "Fundamentals",
+            "question": "What is the difference between / and // in Python?",
+            "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+            "keywords": [
+              "division",
+              "operators"
+            ],
+            "related_questions": [
+              "Explain what is the difference between / and // in python?",
+              "What should I know about what is the difference between?"
+            ],
+            "code_example": "print(7 / 2)\nprint(7 // 2)",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.4759945062160028
+            },
+            {
+              "record": {
+                "id": "py008",
+                "category": "Fundamentals",
+                "question": "What is the difference between for and while loops?",
+                "answer": "Use for to iterate over a known iterable; use while when execution depends on a condition.",
+                "keywords": [
+                  "loops",
+                  "for",
+                  "while"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between for and while loops?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "for i in range(5):\n    print(i)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.39328967947883564
+            },
+            {
+              "record": {
+                "id": "py026",
+                "category": "Functions",
+                "question": "What is the difference between parameters and arguments?",
+                "answer": "Parameters are names declared by a function; arguments are values supplied in a call.",
+                "keywords": [
+                  "parameters",
+                  "arguments"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between parameters and arguments?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+                "difficulty": "Beginner"
+              },
+              "score": 0.3899787571440173
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Fundamentals?",
+            "When should I use Fundamentals?",
+            "Show an example of Fundamentals"
+          ],
+          "latency_ms": 7.257
+        },
+        "timestamp": "2026-12-14T13:06:24.784935+00:00"
+      },
+      {
+        "role": "user",
+        "content": "what is list",
+        "timestamp": "2026-12-14T13:06:31.375563+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.5236818949384144,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.5236818949384144
+            },
+            {
+              "record": {
+                "id": "py104",
+                "category": "Lists",
+                "question": "What is a list comprehension?",
+                "answer": "A list comprehension creates a list using an expression, optional condition, and iteration.",
+                "keywords": [
+                  "list comprehension"
+                ],
+                "related_questions": [
+                  "Explain what is a list comprehension?",
+                  "What should I know about what is a list comprehension?"
+                ],
+                "code_example": "squares = [x*x for x in range(10) if x % 2 == 0]",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.46850717303289696
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.35322321261036915
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 4.712
+        },
+        "timestamp": "2026-12-14T13:06:31.375566+00:00"
+      },
+      {
+        "role": "user",
+        "content": "tuple",
+        "timestamp": "2026-12-14T13:06:39.203383+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.",
+          "short_answer": null,
+          "score": 0.7069011089268424,
+          "matched_question": "What is a tuple in Python?",
+          "category": "Tuples",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "point = (10, 20)",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py018",
+          "source_id": "py018",
+          "source_entry": {
+            "id": "py018",
+            "category": "Tuples",
+            "question": "What is a tuple in Python?",
+            "answer": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.",
+            "keywords": [
+              "tuple",
+              "immutable"
+            ],
+            "related_questions": [
+              "Explain what is a tuple in python?",
+              "What should I know about what is a tuple in?"
+            ],
+            "code_example": "point = (10, 20)",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py018",
+                "category": "Tuples",
+                "question": "What is a tuple in Python?",
+                "answer": "A tuple is an ordered, immutable sequence, often used for fixed collections or to return multiple values.",
+                "keywords": [
+                  "tuple",
+                  "immutable"
+                ],
+                "related_questions": [
+                  "Explain what is a tuple in python?",
+                  "What should I know about what is a tuple in?"
+                ],
+                "code_example": "point = (10, 20)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.7069011089268424
+            },
+            {
+              "record": {
+                "id": "py083",
+                "category": "Coding Concepts",
+                "question": "What is time complexity?",
+                "answer": "Time complexity describes how an algorithm's running work grows with input size, usually in asymptotic terms such as O(n).",
+                "keywords": [
+                  "time complexity",
+                  "big o"
+                ],
+                "related_questions": [
+                  "Explain what is time complexity?",
+                  "What should I know about what is time complexity?"
+                ],
+                "code_example": "def find(items, target):\n    return target in items",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.02028459817957974
+            },
+            {
+              "record": {
+                "id": "py084",
+                "category": "Coding Concepts",
+                "question": "What is space complexity?",
+                "answer": "Space complexity describes how memory usage grows as input size grows.",
+                "keywords": [
+                  "space complexity",
+                  "memory"
+                ],
+                "related_questions": [
+                  "Explain what is space complexity?",
+                  "What should I know about what is space complexity?"
+                ],
+                "code_example": "result = [x*x for x in range(n)]",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.019550867300577965
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Tuples?",
+            "When should I use Tuples?",
+            "Show an example of Tuples"
+          ],
+          "latency_ms": 6.126
+        },
+        "timestamp": "2026-12-14T13:06:39.203386+00:00"
+      },
+      {
+        "role": "user",
+        "content": "dictionary",
+        "timestamp": "2026-12-14T13:06:49.403002+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+        "response": {
+          "conversation_id": "5c35a225-904b-4f35-b655-150afb847c7c",
+          "accepted": true,
+          "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+          "short_answer": null,
+          "score": 0.6126542888502339,
+          "matched_question": "What is a Python dictionary?",
+          "category": "Dictionaries",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "student = {'name': 'Asha', 'age': 20}",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py021",
+          "source_id": "py021",
+          "source_entry": {
+            "id": "py021",
+            "category": "Dictionaries",
+            "question": "What is a Python dictionary?",
+            "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+            "keywords": [
+              "dict",
+              "key",
+              "value"
+            ],
+            "related_questions": [
+              "Explain what is a python dictionary?",
+              "What should I know about what is a python dictionary?"
+            ],
+            "code_example": "student = {'name': 'Asha', 'age': 20}",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py021",
+                "category": "Dictionaries",
+                "question": "What is a Python dictionary?",
+                "answer": "A dictionary stores key-value pairs and is mutable. Keys must be hashable and unique.",
+                "keywords": [
+                  "dict",
+                  "key",
+                  "value"
+                ],
+                "related_questions": [
+                  "Explain what is a python dictionary?",
+                  "What should I know about what is a python dictionary?"
+                ],
+                "code_example": "student = {'name': 'Asha', 'age': 20}",
+                "difficulty": "Beginner"
+              },
+              "score": 0.6126542888502339
+            },
+            {
+              "record": {
+                "id": "py453",
+                "category": "Python Data Structures",
+                "subcategory": "Dictionaries",
+                "topic": "Dictionary design",
+                "question": "How do Python dictionaries find values?",
+                "alternative_phrasings": [
+                  "Explain dictionary design in Python",
+                  "How does dictionary design work?"
+                ],
+                "short_answer": "Dictionaries map hashable keys to values using hash tables.",
+                "answer": "Dictionaries map hashable keys to values using hash tables.\n\nA key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "detailed_answer": "Dictionaries map hashable keys to values using hash tables.\n\nA key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "explanation": "A key is hashed, and a table stores probes to locate the associated value. Keys should remain hashable and preferably stable.",
+                "code_example": "scores={'Ada': 10}\nprint(scores['Ada'])",
+                "expected_output": "10",
+                "keywords": [
+                  "dictionary design",
+                  "dictionaries"
+                ],
+                "related_questions": [
+                  "Explain dictionary design in Python",
+                  "How does dictionary design work?"
+                ],
+                "related_topics": [
+                  "Dictionary design",
+                  "Dictionaries"
+                ],
+                "difficulty": "Intermediate",
+                "source": {
+                  "name": "Python documentation",
+                  "url": "https://docs.python.org/3/",
+                  "version": "Python 3.12+"
+                }
+              },
+              "score": 0.5881758422391682
+            },
+            {
+              "record": {
+                "id": "py022",
+                "category": "Dictionaries",
+                "question": "How do I access dictionary values safely?",
+                "answer": "Use brackets for required keys and get() when a missing key should return a default.",
+                "keywords": [
+                  "dictionary",
+                  "get",
+                  "key"
+                ],
+                "related_questions": [
+                  "Explain how do i access dictionary values safely?",
+                  "What should I know about how do i access dictionary?"
+                ],
+                "code_example": "data = {'id': 1}\nprint(data.get('name', 'Unknown'))",
+                "difficulty": "Beginner"
+              },
+              "score": 0.5180863346054592
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Dictionaries?",
+            "When should I use Dictionaries?",
+            "Show an example of Dictionaries"
+          ],
+          "latency_ms": 4.036
+        },
+        "timestamp": "2026-12-14T13:06:49.403006+00:00"
+      }
+    ],
+    "updated_at": "2026-12-14T13:06:49.402987+00:00"
+  },
+  {
+    "id": "7f0ba764-81a7-44a2-9877-8b4aebfcfff9",
+    "title": "What is the capital of France?",
+    "created_at": "2026-12-12T23:14:35.815912+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-12T23:14:35.815930+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "7f0ba764-81a7-44a2-9877-8b4aebfcfff9",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.2816483622257902,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2816483622257902
+            },
+            {
+              "record": {
+                "id": "py111",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between composition and inheritance?",
+                "answer": "Inheritance expresses is-a and shares implementation through type hierarchy. Composition expresses has-a and delegates to contained objects.",
+                "keywords": [
+                  "composition",
+                  "inheritance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between composition and inheritance?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Team:\n    def __init__(self): self.members = []",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.2672434442889851
+            },
+            {
+              "record": {
+                "id": "py048",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between class and instance attributes?",
+                "answer": "A class attribute belongs to the class and is shared by default; an instance attribute belongs to one object.",
+                "keywords": [
+                  "attributes",
+                  "class",
+                  "instance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between class and instance attributes?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Item:\n    count = 0\n    def __init__(self):\n        self.name = 'item'",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.23982076479936595
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 6.478
+        },
+        "timestamp": "2026-12-12T23:14:35.815933+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:14:35.815926+00:00"
+  },
+  {
+    "id": "6cf68b48-0da0-46ad-b871-191275d22fea",
+    "title": "What is a Python list?",
+    "created_at": "2026-12-12T23:14:35.802592+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-12T23:14:35.802623+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "6cf68b48-0da0-46ad-b871-191275d22fea",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.8231654519511696,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.8231654519511696
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.35355871974047776
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.3371625029374245
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 11.55
+        },
+        "timestamp": "2026-12-12T23:14:35.802629+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:14:35.802616+00:00"
+  },
+  {
+    "id": "798d169e-e6ef-4f9d-a82b-c6d0216d3bc5",
+    "title": "What is the capital of France?",
+    "created_at": "2026-12-12T23:11:07.135266+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-12T23:11:07.135292+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "798d169e-e6ef-4f9d-a82b-c6d0216d3bc5",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.2816483622257902,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2816483622257902
+            },
+            {
+              "record": {
+                "id": "py111",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between composition and inheritance?",
+                "answer": "Inheritance expresses is-a and shares implementation through type hierarchy. Composition expresses has-a and delegates to contained objects.",
+                "keywords": [
+                  "composition",
+                  "inheritance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between composition and inheritance?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Team:\n    def __init__(self): self.members = []",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.2672434442889851
+            },
+            {
+              "record": {
+                "id": "py048",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between class and instance attributes?",
+                "answer": "A class attribute belongs to the class and is shared by default; an instance attribute belongs to one object.",
+                "keywords": [
+                  "attributes",
+                  "class",
+                  "instance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between class and instance attributes?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Item:\n    count = 0\n    def __init__(self):\n        self.name = 'item'",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.23982076479936595
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 9.892
+        },
+        "timestamp": "2026-12-12T23:11:07.135296+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:11:07.135287+00:00"
+  },
+  {
+    "id": "c6e6eacf-cb9c-48fe-92e2-1cb36c5df166",
+    "title": "What is a Python list?",
+    "created_at": "2026-12-12T23:11:07.118996+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-12T23:11:07.119014+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "c6e6eacf-cb9c-48fe-92e2-1cb36c5df166",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.8231654519511696,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.8231654519511696
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.35355871974047776
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.3371625029374245
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 7.439
+        },
+        "timestamp": "2026-12-12T23:11:07.119017+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:11:07.119010+00:00"
+  },
+  {
+    "id": "397f4b57-5325-4c36-8111-96f96668a758",
+    "title": "What is the capital of France?",
+    "created_at": "2026-12-12T23:03:02.265880+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-12T23:03:02.265923+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "397f4b57-5325-4c36-8111-96f96668a758",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.2816483622257902,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2816483622257902
+            },
+            {
+              "record": {
+                "id": "py111",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between composition and inheritance?",
+                "answer": "Inheritance expresses is-a and shares implementation through type hierarchy. Composition expresses has-a and delegates to contained objects.",
+                "keywords": [
+                  "composition",
+                  "inheritance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between composition and inheritance?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Team:\n    def __init__(self): self.members = []",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.2672434442889851
+            },
+            {
+              "record": {
+                "id": "py048",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between class and instance attributes?",
+                "answer": "A class attribute belongs to the class and is shared by default; an instance attribute belongs to one object.",
+                "keywords": [
+                  "attributes",
+                  "class",
+                  "instance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between class and instance attributes?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Item:\n    count = 0\n    def __init__(self):\n        self.name = 'item'",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.23982076479936595
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 11.345
+        },
+        "timestamp": "2026-12-12T23:03:02.265929+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:03:02.265915+00:00"
+  },
+  {
+    "id": "e1f7fe33-66f9-4af2-9312-df5cdd15189b",
+    "title": "What is a Python list?",
+    "created_at": "2026-12-12T23:03:02.246738+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-12T23:03:02.246764+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "e1f7fe33-66f9-4af2-9312-df5cdd15189b",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.8231654519511696,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.8231654519511696
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.35355871974047776
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.3371625029374245
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 11.384
+        },
+        "timestamp": "2026-12-12T23:03:02.246769+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T23:03:02.246759+00:00"
+  },
+  {
+    "id": "d165bab6-ed73-4f8d-830e-8f26675393e8",
+    "title": "What is a Python decorator?",
+    "created_at": "2026-12-12T22:52:40.480008+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python decorator?",
+        "timestamp": "2026-12-12T22:52:40.480031+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A decorator wraps another callable to add behavior while preserving the original callable's interface, often using functools.wraps.",
+        "response": {
+          "conversation_id": "d165bab6-ed73-4f8d-830e-8f26675393e8",
+          "accepted": true,
+          "answer": "A decorator wraps another callable to add behavior while preserving the original callable's interface, often using functools.wraps.",
+          "short_answer": null,
+          "score": 0.6970871837997721,
+          "matched_question": "What is a decorator?",
+          "category": "Advanced",
+          "subcategory": null,
+          "difficulty": "Intermediate",
+          "code_example": "def decorate(fn):\n    def wrapper(*args, **kwargs):\n        return fn(*args, **kwargs)\n    return wrapper",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py063",
+          "source_id": "py063",
+          "source_entry": {
+            "id": "py063",
+            "category": "Advanced",
+            "question": "What is a decorator?",
+            "answer": "A decorator wraps another callable to add behavior while preserving the original callable's interface, often using functools.wraps.",
+            "keywords": [
+              "decorator",
+              "wrap"
+            ],
+            "related_questions": [
+              "Explain what is a decorator?",
+              "What should I know about what is a decorator?"
+            ],
+            "code_example": "def decorate(fn):\n    def wrapper(*args, **kwargs):\n        return fn(*args, **kwargs)\n    return wrapper",
+            "difficulty": "Intermediate"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py063",
+                "category": "Advanced",
+                "question": "What is a decorator?",
+                "answer": "A decorator wraps another callable to add behavior while preserving the original callable's interface, often using functools.wraps.",
+                "keywords": [
+                  "decorator",
+                  "wrap"
+                ],
+                "related_questions": [
+                  "Explain what is a decorator?",
+                  "What should I know about what is a decorator?"
+                ],
+                "code_example": "def decorate(fn):\n    def wrapper(*args, **kwargs):\n        return fn(*args, **kwargs)\n    return wrapper",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.6970871837997721
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.32458208668617966
+            },
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2536848278858926
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Advanced?",
+            "When should I use Advanced?",
+            "Show an example of Advanced"
+          ],
+          "latency_ms": 12.777
+        },
+        "timestamp": "2026-12-12T22:52:40.480035+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T22:52:40.480026+00:00"
+  },
+  {
+    "id": "b3842263-3f62-40ef-95e0-6164768d1f8d",
+    "title": "What is the capital of France?",
+    "created_at": "2026-12-12T22:50:57.046954+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of France?",
+        "timestamp": "2026-12-12T22:50:57.046972+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+        "response": {
+          "conversation_id": "b3842263-3f62-40ef-95e0-6164768d1f8d",
+          "accepted": false,
+          "answer": "I couldn't find a sufficiently relevant answer in my Python knowledge base. Please try rephrasing your question or ask a Python-related question.",
+          "score": 0.2816483622257902,
+          "matched_question": null,
+          "source": null,
+          "matches": [
+            {
+              "record": {
+                "id": "py095",
+                "category": "Fundamentals",
+                "question": "What is the difference between / and // in Python?",
+                "answer": "The / operator performs true division and returns float; // performs floor division and often returns an integer.",
+                "keywords": [
+                  "division",
+                  "operators"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between / and // in python?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "print(7 / 2)\nprint(7 // 2)",
+                "difficulty": "Beginner"
+              },
+              "score": 0.2816483622257902
+            },
+            {
+              "record": {
+                "id": "py111",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between composition and inheritance?",
+                "answer": "Inheritance expresses is-a and shares implementation through type hierarchy. Composition expresses has-a and delegates to contained objects.",
+                "keywords": [
+                  "composition",
+                  "inheritance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between composition and inheritance?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Team:\n    def __init__(self): self.members = []",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.2672434442889851
+            },
+            {
+              "record": {
+                "id": "py048",
+                "category": "Object-Oriented Programming",
+                "question": "What is the difference between class and instance attributes?",
+                "answer": "A class attribute belongs to the class and is shared by default; an instance attribute belongs to one object.",
+                "keywords": [
+                  "attributes",
+                  "class",
+                  "instance"
+                ],
+                "related_questions": [
+                  "Explain what is the difference between class and instance attributes?",
+                  "What should I know about what is the difference between?"
+                ],
+                "code_example": "class Item:\n    count = 0\n    def __init__(self):\n        self.name = 'item'",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.23982076479936595
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "Explain list and tuple differences",
+            "How does Python memory management work?",
+            "What is a decorator?"
+          ],
+          "latency_ms": 9.041
+        },
+        "timestamp": "2026-12-12T22:50:57.046976+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T22:50:57.046969+00:00"
+  },
+  {
+    "id": "d49763a4-52f7-4c08-a2ea-c331d207377b",
+    "title": "What is a Python list?",
+    "created_at": "2026-12-12T22:50:57.031165+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is a Python list?",
+        "timestamp": "2026-12-12T22:50:57.031195+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "A list is an ordered, mutable sequence that can contain items of different types.",
+        "response": {
+          "conversation_id": "d49763a4-52f7-4c08-a2ea-c331d207377b",
+          "accepted": true,
+          "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+          "short_answer": null,
+          "score": 0.8231654519511696,
+          "matched_question": "What is a Python list?",
+          "category": "Lists",
+          "subcategory": null,
+          "difficulty": "Beginner",
+          "code_example": "items = [1, 'two', 3.0]",
+          "expected_output": "",
+          "source": null,
+          "record_id": "py015",
+          "source_id": "py015",
+          "source_entry": {
+            "id": "py015",
+            "category": "Lists",
+            "question": "What is a Python list?",
+            "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+            "keywords": [
+              "list",
+              "mutable",
+              "sequence"
+            ],
+            "related_questions": [
+              "Explain what is a python list?",
+              "What should I know about what is a python list?"
+            ],
+            "code_example": "items = [1, 'two', 3.0]",
+            "difficulty": "Beginner"
+          },
+          "matches": [
+            {
+              "record": {
+                "id": "py015",
+                "category": "Lists",
+                "question": "What is a Python list?",
+                "answer": "A list is an ordered, mutable sequence that can contain items of different types.",
+                "keywords": [
+                  "list",
+                  "mutable",
+                  "sequence"
+                ],
+                "related_questions": [
+                  "Explain what is a python list?",
+                  "What should I know about what is a python list?"
+                ],
+                "code_example": "items = [1, 'two', 3.0]",
+                "difficulty": "Beginner"
+              },
+              "score": 0.8231654519511696
+            },
+            {
+              "record": {
+                "id": "py001",
+                "category": "Fundamentals",
+                "question": "What is Python?",
+                "answer": "Python is a high-level, interpreted, general-purpose programming language with simple syntax, dynamic typing, and automatic memory management.",
+                "keywords": [
+                  "python",
+                  "language",
+                  "interpreted"
+                ],
+                "related_questions": [
+                  "Explain what is python?",
+                  "What should I know about what is python?"
+                ],
+                "code_example": "print(\"Hello, Python\")",
+                "difficulty": "Beginner"
+              },
+              "score": 0.35355871974047776
+            },
+            {
+              "record": {
+                "id": "py102",
+                "category": "Lists",
+                "question": "How do I sort a list?",
+                "answer": "Use sort() to change a list in place or sorted() to create a sorted copy.",
+                "keywords": [
+                  "list",
+                  "sort"
+                ],
+                "related_questions": [
+                  "Explain how do i sort a list?",
+                  "What should I know about how do i sort a?"
+                ],
+                "code_example": "items = [3, 1, 2]\nitems.sort()",
+                "difficulty": "Intermediate"
+              },
+              "score": 0.3371625029374245
+            }
+          ],
+          "related_topics": [],
+          "follow_up_suggestions": [
+            "What are common mistakes with Lists?",
+            "When should I use Lists?",
+            "Show an example of Lists"
+          ],
+          "latency_ms": 11.615
+        },
+        "timestamp": "2026-12-12T22:50:57.031200+00:00"
+      }
+    ],
+    "updated_at": "2026-12-12T22:50:57.031190+00:00"
+  }
+]
